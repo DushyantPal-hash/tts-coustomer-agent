@@ -1,0 +1,2038 @@
+{
+  "lead-qualification": {
+    "en": [
+      {
+        "speaker": "customer",
+        "voice": "female",
+        "emotion": "curious",
+        "text": "Hi, I filled out a form on your website about a CRM software demo. I'd like to know more.",
+        "pause_after_ms": 500
+      },
+      {
+        "speaker": "agent",
+        "emotion": "friendly",
+        "text": "Thanks for reaching out. I'd be glad to help. Could you tell me a little about your business and how many people would be using the software?",
+        "pause_after_ms": 600
+      },
+      {
+        "speaker": "customer",
+        "voice": "female",
+        "emotion": "neutral",
+        "text": "We're a small real estate agency with about twelve sales agents. We need something to track leads and follow-ups.",
+        "pause_after_ms": 550
+      },
+      {
+        "speaker": "agent",
+        "emotion": "professional",
+        "text": "That's a good fit for our standard plan. What's your timeline for getting a system in place?",
+        "pause_after_ms": 600
+      },
+      {
+        "speaker": "customer",
+        "voice": "female",
+        "emotion": "neutral",
+        "text": "We'd like to start within a month or so, and our budget is around fifteen thousand a year.",
+        "pause_after_ms": 500
+      },
+      {
+        "speaker": "agent",
+        "emotion": "friendly",
+        "text": "That fits well within our standard pricing. Would you be interested in a fifteen-minute online demo this week?",
+        "pause_after_ms": 600
+      },
+      {
+        "speaker": "customer",
+        "voice": "female",
+        "emotion": "happy",
+        "text": "Yes, Thursday afternoon would work.",
+        "pause_after_ms": 450
+      },
+      {
+        "speaker": "agent",
+        "emotion": "friendly",
+        "text": "Great. I'll send a calendar invite for Thursday at three. Please share this with anyone else who'd like to join.",
+        "pause_after_ms": 650
+      },
+      {
+        "speaker": "customer",
+        "voice": "female",
+        "emotion": "happy",
+        "text": "Sure, I'll forward it to my partner. Thanks.",
+        "pause_after_ms": 500
+      },
+      {
+        "speaker": "agent",
+        "emotion": "friendly",
+        "text": "You're welcome. Looking forward to the demo. Have a great day!",
+        "pause_after_ms": 1000
+      }
+    ],
+    "hi": [
+      {
+        "speaker": "customer",
+        "voice": "female",
+        "emotion": "curious",
+        "text": "नमस्ते, मैंने आपकी website पर CRM software demo के लिए form भरा था। और जानना चाहती हूँ।",
+        "pause_after_ms": 500
+      },
+      {
+        "speaker": "agent",
+        "emotion": "friendly",
+        "text": "संपर्क करने के लिए thanks। मैं help करने में खुश हूँ। अपने business के बारे में थोड़ा बताइए, और कितने लोग software use करेंगे?",
+        "pause_after_ms": 600
+      },
+      {
+        "speaker": "customer",
+        "voice": "female",
+        "emotion": "neutral",
+        "text": "हम एक छोटी real estate agency हैं, लगभग 12 sales agents हैं। Leads और follow-ups track करने के लिए कुछ चाहिए।",
+        "pause_after_ms": 550
+      },
+      {
+        "speaker": "agent",
+        "emotion": "professional",
+        "text": "ये हमारे standard plan के लिए अच्छा fit है। System लगाने की timeline क्या सोच रहे हैं?",
+        "pause_after_ms": 600
+      },
+      {
+        "speaker": "customer",
+        "voice": "female",
+        "emotion": "neutral",
+        "text": "एक महीने के अंदर शुरू करना चाहूँगी, और budget साल का लगभग 15,000 rupees है।",
+        "pause_after_ms": 500
+      },
+      {
+        "speaker": "agent",
+        "emotion": "friendly",
+        "text": "ये हमारी standard pricing में आराम से fit हो जाता है। इस हफ़्ते 15 मिनट का online demo चाहेंगे?",
+        "pause_after_ms": 600
+      },
+      {
+        "speaker": "customer",
+        "voice": "female",
+        "emotion": "happy",
+        "text": "हाँ, Thursday दोपहर चलेगा।",
+        "pause_after_ms": 450
+      },
+      {
+        "speaker": "agent",
+        "emotion": "friendly",
+        "text": "बहुत अच्छा। Thursday 3 बजे का calendar invite भेज देता हूँ। जो और लोग join करना चाहें उन्हें भी share कर दीजिएगा।",
+        "pause_after_ms": 650
+      },
+      {
+        "speaker": "customer",
+        "voice": "female",
+        "emotion": "happy",
+        "text": "ज़रूर, partner को forward कर दूँगी। Thanks!",
+        "pause_after_ms": 500
+      },
+      {
+        "speaker": "agent",
+        "emotion": "friendly",
+        "text": "कोई बात नहीं। Demo का इंतज़ार रहेगा। आपका दिन अच्छा रहे!",
+        "pause_after_ms": 1000
+      }
+    ],
+    "ta": [
+      {
+        "speaker": "customer",
+        "voice": "female",
+        "emotion": "curious",
+        "text": "வணக்கம், உங்க வெப்சைட்டுல CRM மென்பொருள் டெமோவுக்காக ஃபார்ம் நிரப்பினேன். இன்னும் விவரம் தெரிஞ்சுக்கணும்.",
+        "pause_after_ms": 500
+      },
+      {
+        "speaker": "agent",
+        "emotion": "friendly",
+        "text": "தொடர்பு கொண்டதுக்கு நன்றி. உதவ மகிழ்ச்சி. உங்க தொழிலைப் பத்தி கொஞ்சம் சொல்லுங்க, எத்தனை பேர் மென்பொருளை பயன்படுத்துவாங்க?",
+        "pause_after_ms": 600
+      },
+      {
+        "speaker": "customer",
+        "voice": "female",
+        "emotion": "neutral",
+        "text": "நாங்க சிறிய ரியல் எஸ்டேட் ஏஜென்சி, சுமார் பன்னிரண்டு விற்பனை முகவர்கள் இருக்காங்க. லீட்ஸ், ஃபாலோ-அப்களை கண்காணிக்கணும்.",
+        "pause_after_ms": 550
+      },
+      {
+        "speaker": "agent",
+        "emotion": "professional",
+        "text": "இது எங்க நிலையான திட்டத்துக்கு நல்ல பொருத்தம். சிஸ்டத்தை எப்போ தொடங்கணும்னு நினைக்கிறீங்க?",
+        "pause_after_ms": 600
+      },
+      {
+        "speaker": "customer",
+        "voice": "female",
+        "emotion": "neutral",
+        "text": "ஒரு மாசத்துக்குள்ள தொடங்கணும், பட்ஜெட் வருஷத்துக்கு சுமார் பதினைந்தாயிரம் ரூபாய்.",
+        "pause_after_ms": 500
+      },
+      {
+        "speaker": "agent",
+        "emotion": "friendly",
+        "text": "இது எங்க நிலையான விலைக்குள் நல்லா பொருந்துது. இந்த வாரம் பதினைந்து நிமிஷ ஆன்லைன் டெமோவுக்கு விருப்பமா?",
+        "pause_after_ms": 600
+      },
+      {
+        "speaker": "customer",
+        "voice": "female",
+        "emotion": "happy",
+        "text": "ஆம், வியாழக்கிழமை மதியம் ஓகே.",
+        "pause_after_ms": 450
+      },
+      {
+        "speaker": "agent",
+        "emotion": "friendly",
+        "text": "சூப்பர். வியாழக்கிழமை மூன்று மணிக்கு கேலண்டர் அழைப்பை அனுப்புறேன். சேர விரும்புற மற்றவங்களுக்கும் பகிருங்க.",
+        "pause_after_ms": 650
+      },
+      {
+        "speaker": "customer",
+        "voice": "female",
+        "emotion": "happy",
+        "text": "சரி, கூட்டாளிக்கு ஃபார்வர்ட் செய்றேன். நன்றி.",
+        "pause_after_ms": 500
+      },
+      {
+        "speaker": "agent",
+        "emotion": "friendly",
+        "text": "மிக்க நன்றி. டெமோவுக்கு காத்திருக்கிறேன். நல்ல நாள்!",
+        "pause_after_ms": 1000
+      }
+    ],
+    "te": [
+      {
+        "speaker": "customer",
+        "voice": "female",
+        "emotion": "curious",
+        "text": "నమస్తే, మీ వెబ్‌సైట్‌లో CRM సాఫ్ట్‌వేర్ డెమో కోసం ఫారం నింపాను. మరింత తెలుసుకోవాలనుకుంటున్నాను.",
+        "pause_after_ms": 500
+      },
+      {
+        "speaker": "agent",
+        "emotion": "friendly",
+        "text": "సంప్రదించినందుకు ధన్యవాదాలు. సహాయం చేయడానికి సంతోషిస్తాను. మీ వ్యాపారం గురించి కొంచెం చెప్పండి, సాఫ్ట్‌వేర్ ఎంతమంది వాడుతారు?",
+        "pause_after_ms": 600
+      },
+      {
+        "speaker": "customer",
+        "voice": "female",
+        "emotion": "neutral",
+        "text": "మేము చిన్న రియల్ ఎస్టేట్ ఏజెన్సీ, సుమారు పన్నెండు సేల్స్ ఏజెంట్లు ఉన్నారు. లీడ్స్, ఫాలో-అప్‌లు ట్రాక్ చేయాలి.",
+        "pause_after_ms": 550
+      },
+      {
+        "speaker": "agent",
+        "emotion": "professional",
+        "text": "ఇది మా స్టాండర్డ్ ప్లాన్‌కు మంచి సరిపోతుంది. సిస్టమ్ అమలు చేయడానికి మీ సమయం ఎంత?",
+        "pause_after_ms": 600
+      },
+      {
+        "speaker": "customer",
+        "voice": "female",
+        "emotion": "neutral",
+        "text": "ఒక నెలలోపు మొదలుపెట్టాలనుకుంటున్నాం, బడ్జెట్ సంవత్సరానికి సుమారు పదిహేను వేల రూపాయలు.",
+        "pause_after_ms": 500
+      },
+      {
+        "speaker": "agent",
+        "emotion": "friendly",
+        "text": "ఇది మా స్టాండర్డ్ ధరలో సరిగ్గా సరిపోతుంది. ఈ వారం పదిహేను నిమిషాల ఆన్‌లైన్ డెమోకు ఆసక్తి ఉందా?",
+        "pause_after_ms": 600
+      },
+      {
+        "speaker": "customer",
+        "voice": "female",
+        "emotion": "happy",
+        "text": "అవును, గురువారం మధ్యాహ్నం సరిపోతుంది.",
+        "pause_after_ms": 450
+      },
+      {
+        "speaker": "agent",
+        "emotion": "friendly",
+        "text": "బాగుంది. గురువారం మూడు గంటలకు క్యాలెండర్ ఆహ్వానం పంపిస్తాను. చేరాలనుకునే ఇతరులకు కూడా షేర్ చేయండి.",
+        "pause_after_ms": 650
+      },
+      {
+        "speaker": "customer",
+        "voice": "female",
+        "emotion": "happy",
+        "text": "తప్పకుండా, భాగస్వామికి ఫార్వర్డ్ చేస్తాను. ధన్యవాదాలు.",
+        "pause_after_ms": 500
+      },
+      {
+        "speaker": "agent",
+        "emotion": "friendly",
+        "text": "మీకు స్వాగతం. డెమో కోసం ఎదురుచూస్తున్నాను. మంచి రోజు!",
+        "pause_after_ms": 1000
+      }
+    ]
+  },
+  "customer-support": {
+    "en": [
+      {
+        "speaker": "customer",
+        "voice": "female",
+        "emotion": "concerned",
+        "text": "Hi, my internet has been down since this morning and I have an important video call in two hours. Can you help?",
+        "pause_after_ms": 550
+      },
+      {
+        "speaker": "agent",
+        "emotion": "empathetic",
+        "text": "I understand how urgent that is. Let me check the status of your connection right away. Could you confirm your registered mobile number?",
+        "pause_after_ms": 600
+      },
+      {
+        "speaker": "customer",
+        "voice": "female",
+        "emotion": "neutral",
+        "text": "Yes, it's nine eight seven six five, four three two one zero.",
+        "pause_after_ms": 450
+      },
+      {
+        "speaker": "agent",
+        "emotion": "professional",
+        "text": "Thank you. I see there's an outage reported in your area, and our team is already working on it. The estimated restoration time is about ninety minutes.",
+        "pause_after_ms": 600
+      },
+      {
+        "speaker": "customer",
+        "voice": "female",
+        "emotion": "concerned",
+        "text": "Ninety minutes is cutting it close. Is there anything you can do to speed it up?",
+        "pause_after_ms": 500
+      },
+      {
+        "speaker": "agent",
+        "emotion": "empathetic",
+        "text": "I've flagged your connection as high priority given your meeting. While I can't promise an earlier fix, I can send you a temporary mobile hotspot pass so you can join your call.",
+        "pause_after_ms": 650
+      },
+      {
+        "speaker": "customer",
+        "voice": "female",
+        "emotion": "happy",
+        "text": "That would be a lifesaver. How do I activate it?",
+        "pause_after_ms": 500
+      },
+      {
+        "speaker": "agent",
+        "emotion": "friendly",
+        "text": "I've sent the activation link by SMS. Just tap it and follow the steps. The pass is valid for four hours.",
+        "pause_after_ms": 600
+      },
+      {
+        "speaker": "customer",
+        "voice": "female",
+        "emotion": "happy",
+        "text": "Got it. Thank you so much for the quick help.",
+        "pause_after_ms": 550
+      },
+      {
+        "speaker": "agent",
+        "emotion": "friendly",
+        "text": "You're welcome. I hope your call goes well. We'll keep you updated on the restoration.",
+        "pause_after_ms": 1000
+      }
+    ],
+    "hi": [
+      {
+        "speaker": "customer",
+        "voice": "female",
+        "emotion": "concerned",
+        "text": "हैलो, आज सुबह से मेरा internet down है, और दो घंटे में एक important video call है। Help कर सकते हैं?",
+        "pause_after_ms": 550
+      },
+      {
+        "speaker": "agent",
+        "emotion": "empathetic",
+        "text": "समझ सकता हूँ, ये कितना urgent है। मैं अभी आपके connection का status check करता हूँ। Registered mobile number confirm कर देंगे?",
+        "pause_after_ms": 600
+      },
+      {
+        "speaker": "customer",
+        "voice": "female",
+        "emotion": "neutral",
+        "text": "हाँ, 98765 43210 है।",
+        "pause_after_ms": 450
+      },
+      {
+        "speaker": "agent",
+        "emotion": "professional",
+        "text": "Thanks। मैं देख रहा हूँ कि आपके area में outage reported है, और हमारी team उस पर काम कर रही है। Estimated restoration time लगभग 90 minutes है।",
+        "pause_after_ms": 600
+      },
+      {
+        "speaker": "customer",
+        "voice": "female",
+        "emotion": "concerned",
+        "text": "90 minutes तो काफ़ी close है। कुछ ऐसा कर सकते हैं जिससे जल्दी हो जाए?",
+        "pause_after_ms": 500
+      },
+      {
+        "speaker": "agent",
+        "emotion": "empathetic",
+        "text": "Meeting को ध्यान में रखते हुए मैंने आपके connection को high priority flag किया है। जल्दी fix का promise तो नहीं कर सकता, लेकिन temporary mobile hotspot pass भेज सकता हूँ ताकि आप call join कर सकें।",
+        "pause_after_ms": 650
+      },
+      {
+        "speaker": "customer",
+        "voice": "female",
+        "emotion": "happy",
+        "text": "वो तो lifesaver होगा। Activate कैसे करूँ?",
+        "pause_after_ms": 500
+      },
+      {
+        "speaker": "agent",
+        "emotion": "friendly",
+        "text": "Activation link SMS पर भेज दिया है। बस tap करके steps follow कीजिए। Pass चार घंटे के लिए valid है।",
+        "pause_after_ms": 600
+      },
+      {
+        "speaker": "customer",
+        "voice": "female",
+        "emotion": "happy",
+        "text": "मिल गया। इतनी जल्दी help के लिए बहुत thanks!",
+        "pause_after_ms": 550
+      },
+      {
+        "speaker": "agent",
+        "emotion": "friendly",
+        "text": "कोई बात नहीं। उम्मीद है call अच्छी रहेगी। Restoration की update हम भेजते रहेंगे।",
+        "pause_after_ms": 1000
+      }
+    ],
+    "ta": [
+      {
+        "speaker": "customer",
+        "voice": "female",
+        "emotion": "concerned",
+        "text": "வணக்கம், காலையிலேர்ந்து என் இணையம் செயலிழந்திருக்கு, இன்னும் இரண்டு மணி நேரத்துல முக்கியமான வீடியோ கால் இருக்கு. உதவ முடியுமா?",
+        "pause_after_ms": 550
+      },
+      {
+        "speaker": "agent",
+        "emotion": "empathetic",
+        "text": "இது எவ்வளவு அவசரம்னு புரியுது. உங்க இணைப்பின் நிலையை இப்பவே பார்க்கிறேன். பதிவு செய்யப்பட்ட மொபைல் எண்ணை உறுதி செய்ய முடியுமா?",
+        "pause_after_ms": 600
+      },
+      {
+        "speaker": "customer",
+        "voice": "female",
+        "emotion": "neutral",
+        "text": "ஆம், ஒன்பது எட்டு ஏழு ஆறு ஐந்து, நான்கு மூன்று இரண்டு ஒன்று பூஜ்யம்.",
+        "pause_after_ms": 450
+      },
+      {
+        "speaker": "agent",
+        "emotion": "professional",
+        "text": "நன்றி. உங்க பகுதியில சேவை தடங்கல் பதிவாகியிருக்கு, எங்க குழு அதை சரி செய்து கொண்டிருக்கு. மீட்புக்கு சுமார் தொண்ணூறு நிமிஷம் ஆகும்.",
+        "pause_after_ms": 600
+      },
+      {
+        "speaker": "customer",
+        "voice": "female",
+        "emotion": "concerned",
+        "text": "தொண்ணூறு நிமிஷம் ரொம்ப நெருக்கமா இருக்கு. சீக்கிரம் செய்ய ஏதாவது பண்ண முடியுமா?",
+        "pause_after_ms": 500
+      },
+      {
+        "speaker": "agent",
+        "emotion": "empathetic",
+        "text": "உங்க மீட்டிங்கை கருத்தில் கொண்டு உங்க இணைப்பை முன்னுரிமையாக குறித்துள்ளேன். சீக்கிரம் சரியாகும்னு உறுதி சொல்ல முடியாது, ஆனா காலுக்கு இணைய மொபைல் ஹாட்ஸ்பாட் பாஸ் அனுப்பலாம்.",
+        "pause_after_ms": 650
+      },
+      {
+        "speaker": "customer",
+        "voice": "female",
+        "emotion": "happy",
+        "text": "அது பெரிய உதவியா இருக்கும். எப்படி ஆக்டிவேட் செய்வது?",
+        "pause_after_ms": 500
+      },
+      {
+        "speaker": "agent",
+        "emotion": "friendly",
+        "text": "ஆக்டிவேஷன் லிங்க் எஸ்எம்எஸ்ல அனுப்பிட்டேன். அதைத் தட்டி வழிமுறைகளைப் பின்பற்றுங்க. பாஸ் நான்கு மணி நேரம் செல்லும்.",
+        "pause_after_ms": 600
+      },
+      {
+        "speaker": "customer",
+        "voice": "female",
+        "emotion": "happy",
+        "text": "கிடைச்சுது. சீக்கிரம் உதவியதுக்கு ரொம்ப நன்றி.",
+        "pause_after_ms": 550
+      },
+      {
+        "speaker": "agent",
+        "emotion": "friendly",
+        "text": "மிக்க நன்றி. உங்க கால் நல்லா போகணும். மீட்பு பற்றிய தகவலைத் தொடர்ந்து தருகிறோம்.",
+        "pause_after_ms": 1000
+      }
+    ],
+    "te": [
+      {
+        "speaker": "customer",
+        "voice": "female",
+        "emotion": "concerned",
+        "text": "నమస్తే, ఉదయం నుంచి నా ఇంటర్నెట్ పనిచేయడం లేదు, రెండు గంటల్లో ముఖ్యమైన వీడియో కాల్ ఉంది. సహాయం చేయగలరా?",
+        "pause_after_ms": 550
+      },
+      {
+        "speaker": "agent",
+        "emotion": "empathetic",
+        "text": "ఇది ఎంత అత్యవసరమో అర్థమవుతోంది. మీ కనెక్షన్ స్థితిని వెంటనే చూస్తాను. మీ రిజిస్టర్డ్ మొబైల్ నంబర్ నిర్ధారించగలరా?",
+        "pause_after_ms": 600
+      },
+      {
+        "speaker": "customer",
+        "voice": "female",
+        "emotion": "neutral",
+        "text": "అవును, తొమ్మిది ఎనిమిది ఏడు ఆరు ఐదు, నాలుగు మూడు రెండు ఒకటి సున్నా.",
+        "pause_after_ms": 450
+      },
+      {
+        "speaker": "agent",
+        "emotion": "professional",
+        "text": "ధన్యవాదాలు. మీ ప్రాంతంలో సేవా అంతరాయం నమోదైంది, మా బృందం దాన్ని పరిష్కరిస్తోంది. పునరుద్ధరణకు సుమారు తొంభై నిమిషాలు పడుతుంది.",
+        "pause_after_ms": 600
+      },
+      {
+        "speaker": "customer",
+        "voice": "female",
+        "emotion": "concerned",
+        "text": "తొంభై నిమిషాలు చాలా దగ్గరగా ఉంది. త్వరగా చేయడానికి ఏదైనా చేయగలరా?",
+        "pause_after_ms": 500
+      },
+      {
+        "speaker": "agent",
+        "emotion": "empathetic",
+        "text": "మీ మీటింగ్‌ను దృష్టిలో ఉంచి మీ కనెక్షన్‌ను హై ప్రయారిటీగా గుర్తించాను. ముందుగా సరిచేస్తామని హామీ ఇవ్వలేను, కానీ మీ కాల్‌కు అనుసంధానం కావడానికి తాత్కాలిక మొబైల్ హాట్‌స్పాట్ పాస్ పంపగలను.",
+        "pause_after_ms": 650
+      },
+      {
+        "speaker": "customer",
+        "voice": "female",
+        "emotion": "happy",
+        "text": "అది పెద్ద ఉపయోగం అవుతుంది. ఎలా యాక్టివేట్ చేయాలి?",
+        "pause_after_ms": 500
+      },
+      {
+        "speaker": "agent",
+        "emotion": "friendly",
+        "text": "యాక్టివేషన్ లింక్ SMS ద్వారా పంపాను. దాన్ని నొక్కి సూచనలను అనుసరించండి. పాస్ నాలుగు గంటల వరకు చెల్లుతుంది.",
+        "pause_after_ms": 600
+      },
+      {
+        "speaker": "customer",
+        "voice": "female",
+        "emotion": "happy",
+        "text": "అందింది. త్వరగా సహాయం చేసినందుకు చాలా ధన్యవాదాలు.",
+        "pause_after_ms": 550
+      },
+      {
+        "speaker": "agent",
+        "emotion": "friendly",
+        "text": "మీకు స్వాగతం. మీ కాల్ బాగా జరగాలని కోరుకుంటున్నాను. పునరుద్ధరణపై మేము మిమ్మల్ని అప్‌డేట్ చేస్తూనే ఉంటాం.",
+        "pause_after_ms": 1000
+      }
+    ]
+  },
+  "appointment-booking": {
+    "en": [
+      {
+        "speaker": "customer",
+        "voice": "female",
+        "emotion": "neutral",
+        "text": "Hi, I'd like to book an appointment with my dentist for a routine check-up next week.",
+        "pause_after_ms": 480
+      },
+      {
+        "speaker": "agent",
+        "emotion": "friendly",
+        "text": "Of course. Doctor Nair has openings on Tuesday at five and Thursday at eleven in the morning. Which works better?",
+        "pause_after_ms": 600
+      },
+      {
+        "speaker": "customer",
+        "voice": "female",
+        "emotion": "neutral",
+        "text": "Thursday at eleven works. How long will the appointment take?",
+        "pause_after_ms": 500
+      },
+      {
+        "speaker": "agent",
+        "emotion": "professional",
+        "text": "A routine check-up usually takes about thirty minutes. Please come ten minutes early to update your records.",
+        "pause_after_ms": 600
+      },
+      {
+        "speaker": "customer",
+        "voice": "female",
+        "emotion": "concerned",
+        "text": "Okay. Is there any fee for rescheduling if something comes up?",
+        "pause_after_ms": 450
+      },
+      {
+        "speaker": "agent",
+        "emotion": "friendly",
+        "text": "No charge if you inform us at least four hours in advance. I'll send the confirmation to your mobile.",
+        "pause_after_ms": 600
+      },
+      {
+        "speaker": "customer",
+        "voice": "female",
+        "emotion": "happy",
+        "text": "Perfect, thanks.",
+        "pause_after_ms": 500
+      },
+      {
+        "speaker": "agent",
+        "emotion": "friendly",
+        "text": "You're welcome. We'll see you on Thursday. Take care!",
+        "pause_after_ms": 1000
+      }
+    ],
+    "hi": [
+      {
+        "speaker": "customer",
+        "voice": "female",
+        "emotion": "neutral",
+        "text": "नमस्ते, मुझे अगले हफ़्ते dentist के साथ routine check-up के लिए appointment book करना था।",
+        "pause_after_ms": 480
+      },
+      {
+        "speaker": "agent",
+        "emotion": "friendly",
+        "text": "बिल्कुल। Doctor Nair के पास Tuesday शाम 5 बजे और Thursday सुबह 11 बजे slots हैं। आपको कौन सा ठीक रहेगा?",
+        "pause_after_ms": 600
+      },
+      {
+        "speaker": "customer",
+        "voice": "female",
+        "emotion": "neutral",
+        "text": "Thursday 11 बजे चलेगा। Appointment में कितना time लगेगा?",
+        "pause_after_ms": 500
+      },
+      {
+        "speaker": "agent",
+        "emotion": "professional",
+        "text": "Routine check-up में आम तौर पर 30 minutes लगते हैं। Records update करने के लिए 10 मिनट पहले आ जाइएगा।",
+        "pause_after_ms": 600
+      },
+      {
+        "speaker": "customer",
+        "voice": "female",
+        "emotion": "concerned",
+        "text": "Okay। अगर कुछ urgent आ जाए और reschedule करना पड़े तो कोई fee है?",
+        "pause_after_ms": 450
+      },
+      {
+        "speaker": "agent",
+        "emotion": "friendly",
+        "text": "अगर कम से कम चार घंटे पहले बता दें तो कोई charge नहीं। Confirmation आपके mobile पर भेज देता हूँ।",
+        "pause_after_ms": 600
+      },
+      {
+        "speaker": "customer",
+        "voice": "female",
+        "emotion": "happy",
+        "text": "Perfect, thanks!",
+        "pause_after_ms": 500
+      },
+      {
+        "speaker": "agent",
+        "emotion": "friendly",
+        "text": "कोई बात नहीं। Thursday को मिलते हैं। अपना ध्यान रखिएगा!",
+        "pause_after_ms": 1000
+      }
+    ],
+    "ta": [
+      {
+        "speaker": "customer",
+        "voice": "female",
+        "emotion": "neutral",
+        "text": "வணக்கம், அடுத்த வாரம் பல் மருத்துவரிடம் வழக்கமான பரிசோதனைக்கு அப்பாயின்ட்மெண்ட் புக் செய்யணும்.",
+        "pause_after_ms": 480
+      },
+      {
+        "speaker": "agent",
+        "emotion": "friendly",
+        "text": "நிச்சயமா. டாக்டர் நாயருக்கு செவ்வாய்க்கிழமை ஐந்து மணிக்கும், வியாழக்கிழமை காலை பதினொரு மணிக்கும் நேரம் இருக்கு. எது வசதி?",
+        "pause_after_ms": 600
+      },
+      {
+        "speaker": "customer",
+        "voice": "female",
+        "emotion": "neutral",
+        "text": "வியாழக்கிழமை பதினொரு மணி சரி. அப்பாயின்ட்மெண்ட் எவ்வளவு நேரம் ஆகும்?",
+        "pause_after_ms": 500
+      },
+      {
+        "speaker": "agent",
+        "emotion": "professional",
+        "text": "வழக்கமான பரிசோதனைக்கு சுமார் முப்பது நிமிஷம் ஆகும். பதிவுகளை புதுப்பிக்க பத்து நிமிஷம் முன்னாடியே வாங்க.",
+        "pause_after_ms": 600
+      },
+      {
+        "speaker": "customer",
+        "voice": "female",
+        "emotion": "concerned",
+        "text": "சரி. ஏதாவது காரணத்தால் மறுதொடக்கம் செய்ய வேண்டியிருந்தா கட்டணம் ஏதாவது உண்டா?",
+        "pause_after_ms": 450
+      },
+      {
+        "speaker": "agent",
+        "emotion": "friendly",
+        "text": "குறைந்தது நான்கு மணி நேரம் முன்னாடி தெரிவிச்சா கட்டணம் இல்லை. உங்க மொபைலுக்கு கன்ஃபர்மேஷன் அனுப்புறேன்.",
+        "pause_after_ms": 600
+      },
+      {
+        "speaker": "customer",
+        "voice": "female",
+        "emotion": "happy",
+        "text": "சூப்பர், நன்றி.",
+        "pause_after_ms": 500
+      },
+      {
+        "speaker": "agent",
+        "emotion": "friendly",
+        "text": "மிக்க நன்றி. வியாழக்கிழமை பாக்கலாம். கவனமா இருங்க!",
+        "pause_after_ms": 1000
+      }
+    ],
+    "te": [
+      {
+        "speaker": "customer",
+        "voice": "female",
+        "emotion": "neutral",
+        "text": "నమస్తే, వచ్చే వారం దంతవైద్యుడితో సాధారణ పరీక్ష కోసం అపాయింట్‌మెంట్ బుక్ చేయాలి.",
+        "pause_after_ms": 480
+      },
+      {
+        "speaker": "agent",
+        "emotion": "friendly",
+        "text": "తప్పకుండా. డాక్టర్ నాయర్‌కు మంగళవారం ఐదు గంటలకు, గురువారం ఉదయం పదకొండు గంటలకు సమయం ఉంది. ఏది సరిపోతుంది?",
+        "pause_after_ms": 600
+      },
+      {
+        "speaker": "customer",
+        "voice": "female",
+        "emotion": "neutral",
+        "text": "గురువారం పదకొండు గంటలు సరిపోతుంది. అపాయింట్‌మెంట్ ఎంత సేపు ఉంటుంది?",
+        "pause_after_ms": 500
+      },
+      {
+        "speaker": "agent",
+        "emotion": "professional",
+        "text": "సాధారణ పరీక్షకు సుమారు ముప్పై నిమిషాలు పడుతుంది. రికార్డులు అప్‌డేట్ చేయడానికి పది నిమిషాలు ముందుగా రండి.",
+        "pause_after_ms": 600
+      },
+      {
+        "speaker": "customer",
+        "voice": "female",
+        "emotion": "concerned",
+        "text": "సరే. ఏదైనా అత్యవసరం వచ్చి రీషెడ్యూల్ చేయాల్సి వస్తే ఫీజు ఉంటుందా?",
+        "pause_after_ms": 450
+      },
+      {
+        "speaker": "agent",
+        "emotion": "friendly",
+        "text": "కనీసం నాలుగు గంటల ముందు తెలిపితే ఛార్జీ లేదు. మీ మొబైల్‌కు కన్ఫర్మేషన్ పంపిస్తాను.",
+        "pause_after_ms": 600
+      },
+      {
+        "speaker": "customer",
+        "voice": "female",
+        "emotion": "happy",
+        "text": "చాలా బాగుంది, ధన్యవాదాలు.",
+        "pause_after_ms": 500
+      },
+      {
+        "speaker": "agent",
+        "emotion": "friendly",
+        "text": "మీకు స్వాగతం. గురువారం కలుద్దాం. జాగ్రత్తగా ఉండండి!",
+        "pause_after_ms": 1000
+      }
+    ]
+  },
+  "order-confirmation": {
+    "en": [
+      {
+        "speaker": "customer",
+        "voice": "female",
+        "emotion": "neutral",
+        "text": "Hi, I just placed an order for a laptop online. I wanted to confirm the details.",
+        "pause_after_ms": 480
+      },
+      {
+        "speaker": "agent",
+        "emotion": "friendly",
+        "text": "Sure, I can help with that. Could you give me your order ID?",
+        "pause_after_ms": 600
+      },
+      {
+        "speaker": "customer",
+        "voice": "female",
+        "emotion": "neutral",
+        "text": "Yes, it's ORD-90452.",
+        "pause_after_ms": 400
+      },
+      {
+        "speaker": "agent",
+        "emotion": "professional",
+        "text": "Thank you. I see the order for a fifteen-inch laptop with sixteen gigabytes of RAM. The total is fifty-nine thousand rupees, and delivery is expected in three to five business days.",
+        "pause_after_ms": 600
+      },
+      {
+        "speaker": "customer",
+        "voice": "female",
+        "emotion": "concerned",
+        "text": "Okay. Did the payment go through? I got a message but wasn't sure.",
+        "pause_after_ms": 500
+      },
+      {
+        "speaker": "agent",
+        "emotion": "professional",
+        "text": "Yes, the payment of fifty-nine thousand rupees has been received. Your order is confirmed and will be shipped by tomorrow evening.",
+        "pause_after_ms": 600
+      },
+      {
+        "speaker": "customer",
+        "voice": "female",
+        "emotion": "happy",
+        "text": "Great. Can I change the delivery address before it ships?",
+        "pause_after_ms": 450
+      },
+      {
+        "speaker": "agent",
+        "emotion": "friendly",
+        "text": "Yes, I can update the address now. Please share the new address and I'll send a confirmation once it's changed.",
+        "pause_after_ms": 600
+      },
+      {
+        "speaker": "customer",
+        "voice": "female",
+        "emotion": "happy",
+        "text": "Thanks, I'll share it in a moment.",
+        "pause_after_ms": 500
+      },
+      {
+        "speaker": "agent",
+        "emotion": "friendly",
+        "text": "You're welcome. I'll keep the order on hold until you confirm. Have a great day!",
+        "pause_after_ms": 1000
+      }
+    ],
+    "hi": [
+      {
+        "speaker": "customer",
+        "voice": "female",
+        "emotion": "neutral",
+        "text": "हैलो, मैंने अभी online एक laptop order किया है। Details confirm करनी थीं।",
+        "pause_after_ms": 480
+      },
+      {
+        "speaker": "agent",
+        "emotion": "friendly",
+        "text": "ज़रूर, मैं help कर सकता हूँ। Order ID बता दीजिए?",
+        "pause_after_ms": 600
+      },
+      {
+        "speaker": "customer",
+        "voice": "female",
+        "emotion": "neutral",
+        "text": "हाँ, ORD-90452 है।",
+        "pause_after_ms": 400
+      },
+      {
+        "speaker": "agent",
+        "emotion": "professional",
+        "text": "Thanks। मुझे order दिख रहा है — fifteen-inch laptop, sixteen gigabytes RAM। Total 59,000 rupees है, और delivery 3 से 5 business days में expected है।",
+        "pause_after_ms": 600
+      },
+      {
+        "speaker": "customer",
+        "voice": "female",
+        "emotion": "concerned",
+        "text": "Okay। Payment हो गया है? मुझे एक message आया था लेकिन sure नहीं थी।",
+        "pause_after_ms": 500
+      },
+      {
+        "speaker": "agent",
+        "emotion": "professional",
+        "text": "हाँ, 59,000 rupees का payment received हो चुका है। आपका order confirm है और कल शाम तक ship हो जाएगा।",
+        "pause_after_ms": 600
+      },
+      {
+        "speaker": "customer",
+        "voice": "female",
+        "emotion": "happy",
+        "text": "बहुत अच्छा। Ship होने से पहले delivery address change कर सकती हूँ?",
+        "pause_after_ms": 450
+      },
+      {
+        "speaker": "agent",
+        "emotion": "friendly",
+        "text": "हाँ, मैं अभी address update कर सकता हूँ। नया address बता दीजिए, change होते ही confirmation भेज दूँगा।",
+        "pause_after_ms": 600
+      },
+      {
+        "speaker": "customer",
+        "voice": "female",
+        "emotion": "happy",
+        "text": "Thanks, थोड़ी देर में भेजती हूँ।",
+        "pause_after_ms": 500
+      },
+      {
+        "speaker": "agent",
+        "emotion": "friendly",
+        "text": "कोई बात नहीं। जब तक आप confirm नहीं करतीं, order hold पर रहेगा। आपका दिन अच्छा रहे!",
+        "pause_after_ms": 1000
+      }
+    ],
+    "ta": [
+      {
+        "speaker": "customer",
+        "voice": "female",
+        "emotion": "neutral",
+        "text": "வணக்கம், நான் ஆன்லைன்ல ஒரு லேப்டாப் ஆர்டர் செய்தேன். விவரங்களை உறுதி செய்யணும்.",
+        "pause_after_ms": 480
+      },
+      {
+        "speaker": "agent",
+        "emotion": "friendly",
+        "text": "நிச்சயமா உதவுகிறேன். உங்க ஆர்டர் ஐடி சொல்ல முடியுமா?",
+        "pause_after_ms": 600
+      },
+      {
+        "speaker": "customer",
+        "voice": "female",
+        "emotion": "neutral",
+        "text": "ஆம், ORD-90452.",
+        "pause_after_ms": 400
+      },
+      {
+        "speaker": "agent",
+        "emotion": "professional",
+        "text": "நன்றி. பதினைந்து அங்குல லேப்டாப், பதினாறு ஜிபி ரேம் ஆர்டர் காணப்படுகிறது. மொத்தம் ஐம்பத்தொன்பதாயிரம் ரூபாய், மூன்று முதல் ஐந்து வேலை நாட்களில் டெலிவரி எதிர்பார்க்கப்படுகிறது.",
+        "pause_after_ms": 600
+      },
+      {
+        "speaker": "customer",
+        "voice": "female",
+        "emotion": "concerned",
+        "text": "சரி. பணம் போயிடுச்சா? ஒரு மெசேஜ் வந்துச்சு, ஆனா உறுதியா தெரியல.",
+        "pause_after_ms": 500
+      },
+      {
+        "speaker": "agent",
+        "emotion": "professional",
+        "text": "ஆம், ஐம்பத்தொன்பதாயிரம் ரூபாய் பணம் பெறப்பட்டது. உங்க ஆர்டர் உறுதி செய்யப்பட்டது, நாளைக்கு சாயங்காலத்துக்குள் அனுப்பப்படும்.",
+        "pause_after_ms": 600
+      },
+      {
+        "speaker": "customer",
+        "voice": "female",
+        "emotion": "happy",
+        "text": "சூப்பர். அனுப்புறதுக்கு முன்னாடி டெலிவரி முகவரியை மாற்றலாமா?",
+        "pause_after_ms": 450
+      },
+      {
+        "speaker": "agent",
+        "emotion": "friendly",
+        "text": "ஆம், இப்பவே முகவரியை புதுப்பிக்கிறேன். புதிய முகவரியைச் சொல்லுங்க, மாற்றம் ஆனதும் கன்ஃபர்மேஷன் அனுப்புறேன்.",
+        "pause_after_ms": 600
+      },
+      {
+        "speaker": "customer",
+        "voice": "female",
+        "emotion": "happy",
+        "text": "நன்றி, கொஞ்ச நேரத்துல அனுப்புறேன்.",
+        "pause_after_ms": 500
+      },
+      {
+        "speaker": "agent",
+        "emotion": "friendly",
+        "text": "மிக்க நன்றி. நீங்கள் உறுதி செய்யும் வரை ஆர்டர் ஹோல்டுல இருக்கும். நல்ல நாள்!",
+        "pause_after_ms": 1000
+      }
+    ],
+    "te": [
+      {
+        "speaker": "customer",
+        "voice": "female",
+        "emotion": "neutral",
+        "text": "నమస్తే, నేను ఆన్‌లైన్‌లో ఒక ల్యాప్‌టాప్ ఆర్డర్ చేశాను. వివరాలు నిర్ధారించాలనుకుంటున్నాను.",
+        "pause_after_ms": 480
+      },
+      {
+        "speaker": "agent",
+        "emotion": "friendly",
+        "text": "తప్పకుండా సహాయం చేస్తాను. మీ ఆర్డర్ ఐడి చెప్పగలరా?",
+        "pause_after_ms": 600
+      },
+      {
+        "speaker": "customer",
+        "voice": "female",
+        "emotion": "neutral",
+        "text": "అవును, ORD-90452.",
+        "pause_after_ms": 400
+      },
+      {
+        "speaker": "agent",
+        "emotion": "professional",
+        "text": "ధన్యవాదాలు. పదిహేను అంగుళాల ల్యాప్‌టాప్, పదహారు జిబి ర్యామ్ ఆర్డర్ కనిపిస్తోంది. మొత్తం యాభై తొమ్మిది వేల రూపాయలు, మూడు నుంచి ఐదు పని దినాల్లో డెలివరీ అంచనా.",
+        "pause_after_ms": 600
+      },
+      {
+        "speaker": "customer",
+        "voice": "female",
+        "emotion": "concerned",
+        "text": "సరే. చెల్లింపు జరిగిందా? ఒక మెసేజ్ వచ్చింది కానీ ఖచ్చితంగా తెలియలేదు.",
+        "pause_after_ms": 500
+      },
+      {
+        "speaker": "agent",
+        "emotion": "professional",
+        "text": "అవును, యాభై తొమ్మిది వేల రూపాయల చెల్లింపు అందింది. మీ ఆర్డర్ నిర్ధారించబడింది, రేపు సాయంత్రం లోపు షిప్ అవుతుంది.",
+        "pause_after_ms": 600
+      },
+      {
+        "speaker": "customer",
+        "voice": "female",
+        "emotion": "happy",
+        "text": "చాలా బాగుంది. షిప్ అయ్యే ముందు డెలివరీ చిరునామా మార్చవచ్చా?",
+        "pause_after_ms": 450
+      },
+      {
+        "speaker": "agent",
+        "emotion": "friendly",
+        "text": "అవును, ఇప్పుడే చిరునామా అప్‌డేట్ చేస్తాను. కొత్త చిరునామా చెప్పండి, మార్పు అయిన వెంటనే నిర్ధారణ పంపిస్తాను.",
+        "pause_after_ms": 600
+      },
+      {
+        "speaker": "customer",
+        "voice": "female",
+        "emotion": "happy",
+        "text": "ధన్యవాదాలు, కాసేపట్లో పంపిస్తాను.",
+        "pause_after_ms": 500
+      },
+      {
+        "speaker": "agent",
+        "emotion": "friendly",
+        "text": "మీకు స్వాగతం. మీరు నిర్ధారించే వరకు ఆర్డర్ హోల్డ్‌లో ఉంటుంది. మంచి రోజు!",
+        "pause_after_ms": 1000
+      }
+    ]
+  },
+  "cart-recovery": {
+    "en": [
+      {
+        "speaker": "customer",
+        "voice": "female",
+        "emotion": "neutral",
+        "text": "Hi, I added a few items to my cart yesterday but didn't complete the order. Is the pricing still the same?",
+        "pause_after_ms": 500
+      },
+      {
+        "speaker": "agent",
+        "emotion": "friendly",
+        "text": "Let me check. Yes, the items are still in your cart, and the prices are unchanged. Would you like me to help you complete the order?",
+        "pause_after_ms": 600
+      },
+      {
+        "speaker": "customer",
+        "voice": "female",
+        "emotion": "concerned",
+        "text": "I was waiting because the delivery charge seemed high. Is there any free shipping offer?",
+        "pause_after_ms": 500
+      },
+      {
+        "speaker": "agent",
+        "emotion": "friendly",
+        "text": "Yes, if your cart total is above two thousand rupees, shipping is free. Your current total is two thousand three hundred, so it qualifies.",
+        "pause_after_ms": 600
+      },
+      {
+        "speaker": "customer",
+        "voice": "female",
+        "emotion": "happy",
+        "text": "Oh, that's good. Can I use the coupon SAVE10 as well?",
+        "pause_after_ms": 450
+      },
+      {
+        "speaker": "agent",
+        "emotion": "professional",
+        "text": "Let me check that code. Yes, SAVE10 is valid and will give you a ten percent discount. I can apply it for you now.",
+        "pause_after_ms": 600
+      },
+      {
+        "speaker": "customer",
+        "voice": "female",
+        "emotion": "happy",
+        "text": "Perfect. Please go ahead and place the order.",
+        "pause_after_ms": 500
+      },
+      {
+        "speaker": "agent",
+        "emotion": "friendly",
+        "text": "Done. Your order is placed with free shipping and the discount applied. You'll get the confirmation email shortly.",
+        "pause_after_ms": 650
+      },
+      {
+        "speaker": "customer",
+        "voice": "female",
+        "emotion": "happy",
+        "text": "Thank you so much for your help.",
+        "pause_after_ms": 500
+      },
+      {
+        "speaker": "agent",
+        "emotion": "friendly",
+        "text": "You're welcome. Glad I could help you complete it. Have a great day!",
+        "pause_after_ms": 1000
+      }
+    ],
+    "hi": [
+      {
+        "speaker": "customer",
+        "voice": "female",
+        "emotion": "neutral",
+        "text": "हैलो, मैंने कल कुछ items cart में डाले थे लेकिन order complete नहीं किया। Pricing अभी भी same है?",
+        "pause_after_ms": 500
+      },
+      {
+        "speaker": "agent",
+        "emotion": "friendly",
+        "text": "Check करता हूँ। हाँ, items अभी भी आपके cart में हैं, और prices same हैं। Order complete करने में help करूँ?",
+        "pause_after_ms": 600
+      },
+      {
+        "speaker": "customer",
+        "voice": "female",
+        "emotion": "concerned",
+        "text": "Delivery charge ज़्यादा लग रहा था, इसलिए रुकी हुई थी। कोई free shipping offer है?",
+        "pause_after_ms": 500
+      },
+      {
+        "speaker": "agent",
+        "emotion": "friendly",
+        "text": "हाँ, अगर cart total 2,000 rupees से ऊपर है तो shipping free है। आपका current total 2,300 है, तो qualify करता है।",
+        "pause_after_ms": 600
+      },
+      {
+        "speaker": "customer",
+        "voice": "female",
+        "emotion": "happy",
+        "text": "अच्छा, ये तो good है। Coupon SAVE10 भी use कर सकती हूँ?",
+        "pause_after_ms": 450
+      },
+      {
+        "speaker": "agent",
+        "emotion": "professional",
+        "text": "वो code check करता हूँ। हाँ, SAVE10 valid है और 10% discount देगा। मैं अभी apply कर देता हूँ।",
+        "pause_after_ms": 600
+      },
+      {
+        "speaker": "customer",
+        "voice": "female",
+        "emotion": "happy",
+        "text": "Perfect। Order place कर दीजिए।",
+        "pause_after_ms": 500
+      },
+      {
+        "speaker": "agent",
+        "emotion": "friendly",
+        "text": "हो गया। Free shipping और discount के साथ order place हो गया है। Confirmation email थोड़ी देर में मिल जाएगा।",
+        "pause_after_ms": 650
+      },
+      {
+        "speaker": "customer",
+        "voice": "female",
+        "emotion": "happy",
+        "text": "Help के लिए बहुत thanks!",
+        "pause_after_ms": 500
+      },
+      {
+        "speaker": "agent",
+        "emotion": "friendly",
+        "text": "कोई बात नहीं। Order complete करवाने में help करके अच्छा लगा। आपका दिन अच्छा रहे!",
+        "pause_after_ms": 1000
+      }
+    ],
+    "ta": [
+      {
+        "speaker": "customer",
+        "voice": "female",
+        "emotion": "neutral",
+        "text": "வணக்கம், நேத்து சில பொருட்களை கார்ட்ல சேர்த்தேன் ஆனா ஆர்டர் முடிக்கல. விலை இப்பவும் அதே தானா?",
+        "pause_after_ms": 500
+      },
+      {
+        "speaker": "agent",
+        "emotion": "friendly",
+        "text": "செக் பண்றேன். ஆம், பொருட்கள் இன்னும் கார்ட்ல இருக்கு, விலையும் மாறல. ஆர்டரை முடிக்க உதவட்டுமா?",
+        "pause_after_ms": 600
+      },
+      {
+        "speaker": "customer",
+        "voice": "female",
+        "emotion": "concerned",
+        "text": "டெலிவரி கட்டணம் அதிகமா இருந்ததால நிறுத்தினேன். இலவச ஷிப்பிங் ஆஃபர் ஏதாவது இருக்கா?",
+        "pause_after_ms": 500
+      },
+      {
+        "speaker": "agent",
+        "emotion": "friendly",
+        "text": "ஆம், கார்ட் மொத்தம் இரண்டாயிரம் ரூபாய்க்கு மேல் இருந்தா ஷிப்பிங் இலவசம். உங்க தற்போதைய மொத்தம் இரண்டாயிரத்து முந்நூறு, அதனால தகுதி உண்டு.",
+        "pause_after_ms": 600
+      },
+      {
+        "speaker": "customer",
+        "voice": "female",
+        "emotion": "happy",
+        "text": "அப்படியா, நல்லது. SAVE10 கூப்பனையும் பயன்படுத்தலாமா?",
+        "pause_after_ms": 450
+      },
+      {
+        "speaker": "agent",
+        "emotion": "professional",
+        "text": "அந்த கோடை செக் பண்றேன். ஆம், SAVE10 செல்லும், பத்து சதவீத தள்ளுபடி கிடைக்கும். இப்பவே பயன்படுத்துறேன்.",
+        "pause_after_ms": 600
+      },
+      {
+        "speaker": "customer",
+        "voice": "female",
+        "emotion": "happy",
+        "text": "சூப்பர். ஆர்டரை போடுங்க.",
+        "pause_after_ms": 500
+      },
+      {
+        "speaker": "agent",
+        "emotion": "friendly",
+        "text": "முடிஞ்சது. இலவச ஷிப்பிங், தள்ளுபடியோட ஆர்டர் போட்டாச்சு. கன்ஃபர்மேஷன் ஈமெயில் சீக்கிரம் வரும்.",
+        "pause_after_ms": 650
+      },
+      {
+        "speaker": "customer",
+        "voice": "female",
+        "emotion": "happy",
+        "text": "உதவிக்கு ரொம்ப நன்றி.",
+        "pause_after_ms": 500
+      },
+      {
+        "speaker": "agent",
+        "emotion": "friendly",
+        "text": "மிக்க நன்றி. ஆர்டர் முடிக்க உதவியதுல சந்தோஷம். நல்ல நாள்!",
+        "pause_after_ms": 1000
+      }
+    ],
+    "te": [
+      {
+        "speaker": "customer",
+        "voice": "female",
+        "emotion": "neutral",
+        "text": "నమస్తే, నిన్న కొన్ని వస్తువులు కార్ట్‌లో పెట్టాను కానీ ఆర్డర్ పూర్తి చేయలేదు. ధరలు ఇప్పటికీ అవేనా?",
+        "pause_after_ms": 500
+      },
+      {
+        "speaker": "agent",
+        "emotion": "friendly",
+        "text": "చూస్తాను. అవును, వస్తువులు ఇంకా మీ కార్ట్‌లో ఉన్నాయి, ధరలు మారలేదు. ఆర్డర్ పూర్తి చేయడంలో సహాయం చేయాలా?",
+        "pause_after_ms": 600
+      },
+      {
+        "speaker": "customer",
+        "voice": "female",
+        "emotion": "concerned",
+        "text": "డెలివరీ ఛార్జీ ఎక్కువగా అనిపించి ఆపేశాను. ఉచిత షిప్పింగ్ ఆఫర్ ఏదైనా ఉందా?",
+        "pause_after_ms": 500
+      },
+      {
+        "speaker": "agent",
+        "emotion": "friendly",
+        "text": "అవును, కార్ట్ మొత్తం రెండు వేల రూపాయలకు మించి ఉంటే షిప్పింగ్ ఉచితం. మీ ప్రస్తుత మొత్తం రెండు వేల మూడు వందలు, కాబట్టి అర్హత ఉంది.",
+        "pause_after_ms": 600
+      },
+      {
+        "speaker": "customer",
+        "voice": "female",
+        "emotion": "happy",
+        "text": "ఓహో, బాగుంది. SAVE10 కూపన్ కూడా వాడవచ్చా?",
+        "pause_after_ms": 450
+      },
+      {
+        "speaker": "agent",
+        "emotion": "professional",
+        "text": "ఆ కోడ్ చూస్తాను. అవును, SAVE10 చెల్లుతుంది, పది శాతం తగ్గింపు ఇస్తుంది. ఇప్పుడే వర్తింపజేస్తాను.",
+        "pause_after_ms": 600
+      },
+      {
+        "speaker": "customer",
+        "voice": "female",
+        "emotion": "happy",
+        "text": "చాలా బాగుంది. ఆర్డర్ పెట్టండి.",
+        "pause_after_ms": 500
+      },
+      {
+        "speaker": "agent",
+        "emotion": "friendly",
+        "text": "అయింది. ఉచిత షిప్పింగ్, తగ్గింపుతో ఆర్డర్ పెట్టబడింది. కన్ఫర్మేషన్ ఇమెయిల్ త్వరలో వస్తుంది.",
+        "pause_after_ms": 650
+      },
+      {
+        "speaker": "customer",
+        "voice": "female",
+        "emotion": "happy",
+        "text": "సహాయానికి చాలా ధన్యవాదాలు.",
+        "pause_after_ms": 500
+      },
+      {
+        "speaker": "agent",
+        "emotion": "friendly",
+        "text": "మీకు స్వాగతం. ఆర్డర్ పూర్తి చేయడంలో సహాయం చేయడం సంతోషంగా ఉంది. మంచి రోజు!",
+        "pause_after_ms": 1000
+      }
+    ]
+  },
+  "payment-reminders": {
+    "en": [
+      {
+        "speaker": "customer",
+        "voice": "female",
+        "emotion": "neutral",
+        "text": "Hello, this is a reminder that your electricity bill of three thousand two hundred rupees is due tomorrow.",
+        "pause_after_ms": 500
+      },
+      {
+        "speaker": "agent",
+        "emotion": "concerned",
+        "text": "Oh, I thought I had already paid it. Let me check. Can you confirm the bill period?",
+        "pause_after_ms": 550
+      },
+      {
+        "speaker": "customer",
+        "voice": "female",
+        "emotion": "professional",
+        "text": "This is for the billing cycle from the first to the thirty-first of last month. Payment is due by tomorrow at five in the evening.",
+        "pause_after_ms": 600
+      },
+      {
+        "speaker": "agent",
+        "emotion": "neutral",
+        "text": "Okay, I'll pay it today. What's the easiest way to do it?",
+        "pause_after_ms": 450
+      },
+      {
+        "speaker": "customer",
+        "voice": "female",
+        "emotion": "friendly",
+        "text": "You can pay through the official app or the website. Would you like me to send a payment link to your registered mobile number?",
+        "pause_after_ms": 600
+      },
+      {
+        "speaker": "agent",
+        "emotion": "neutral",
+        "text": "Yes, please send the link. I'll pay right away.",
+        "pause_after_ms": 450
+      },
+      {
+        "speaker": "customer",
+        "voice": "female",
+        "emotion": "friendly",
+        "text": "I've sent the link. Once the payment is made, you'll get a receipt by SMS and email.",
+        "pause_after_ms": 600
+      },
+      {
+        "speaker": "agent",
+        "emotion": "happy",
+        "text": "Got it. Thanks for the reminder.",
+        "pause_after_ms": 500
+      },
+      {
+        "speaker": "customer",
+        "voice": "female",
+        "emotion": "friendly",
+        "text": "You're welcome. Please pay before the deadline to avoid late fees. Have a good day!",
+        "pause_after_ms": 1000
+      }
+    ],
+    "hi": [
+      {
+        "speaker": "customer",
+        "voice": "female",
+        "emotion": "neutral",
+        "text": "नमस्ते, ये reminder है कि आपका 3,200 rupees का electricity bill कल due है।",
+        "pause_after_ms": 500
+      },
+      {
+        "speaker": "agent",
+        "emotion": "concerned",
+        "text": "अरे, मुझे लगा था मैंने pay कर दिया है। Check करती हूँ। Bill period confirm कर देंगे?",
+        "pause_after_ms": 550
+      },
+      {
+        "speaker": "customer",
+        "voice": "female",
+        "emotion": "professional",
+        "text": "ये पिछले महीने की पहली से इकतीस तारीख़ की billing cycle के लिए है। Payment कल शाम 5 बजे तक due है।",
+        "pause_after_ms": 600
+      },
+      {
+        "speaker": "agent",
+        "emotion": "neutral",
+        "text": "Okay, आज ही pay कर देती हूँ। सबसे आसान तरीका क्या है?",
+        "pause_after_ms": 450
+      },
+      {
+        "speaker": "customer",
+        "voice": "female",
+        "emotion": "friendly",
+        "text": "Official app या website से pay कर सकती हैं। क्या आपके registered mobile number पर payment link भेज दूँ?",
+        "pause_after_ms": 600
+      },
+      {
+        "speaker": "agent",
+        "emotion": "neutral",
+        "text": "हाँ, link भेज दीजिए। मैं अभी pay करती हूँ।",
+        "pause_after_ms": 450
+      },
+      {
+        "speaker": "customer",
+        "voice": "female",
+        "emotion": "friendly",
+        "text": "Link भेज दिया है। Payment होते ही आपको SMS और email पर receipt मिल जाएगी।",
+        "pause_after_ms": 600
+      },
+      {
+        "speaker": "agent",
+        "emotion": "happy",
+        "text": "मिल गया। Reminder के लिए thanks!",
+        "pause_after_ms": 500
+      },
+      {
+        "speaker": "customer",
+        "voice": "female",
+        "emotion": "friendly",
+        "text": "कोई बात नहीं। Late fees से बचने के लिए deadline से पहले pay कर दीजिएगा। आपका दिन अच्छा रहे!",
+        "pause_after_ms": 1000
+      }
+    ],
+    "ta": [
+      {
+        "speaker": "customer",
+        "voice": "female",
+        "emotion": "neutral",
+        "text": "வணக்கம், உங்க மூவாயிரத்து இருநூறு ரூபாய் மின் கட்டணம் நாளைக்கு செலுத்த வேண்டியது என்பதை நினைவூட்ட வந்தேன்.",
+        "pause_after_ms": 500
+      },
+      {
+        "speaker": "agent",
+        "emotion": "concerned",
+        "text": "ஓ, நான் ஏற்கனவே கட்டிட்டேன்னு நினைச்சேன். செக் பண்றேன். பில் காலத்தை உறுதி செய்ய முடியுமா?",
+        "pause_after_ms": 550
+      },
+      {
+        "speaker": "customer",
+        "voice": "female",
+        "emotion": "professional",
+        "text": "இது கடந்த மாதம் ஒன்று முதல் முப்பத்தொன்று வரையிலான பில்லிங் சுழற்சிக்கானது. நாளைக்கு மாலை ஐந்து மணிக்குள் செலுத்த வேண்டும்.",
+        "pause_after_ms": 600
+      },
+      {
+        "speaker": "agent",
+        "emotion": "neutral",
+        "text": "சரி, இன்னைக்கே கட்டிடுறேன். எளிதான வழி என்ன?",
+        "pause_after_ms": 450
+      },
+      {
+        "speaker": "customer",
+        "voice": "female",
+        "emotion": "friendly",
+        "text": "அதிகாரப்பூர்வ செயலி அல்லது வெப்சைட்டில் கட்டலாம். பதிவு செய்யப்பட்ட மொபைல் எண்ணுக்கு கட்டண லிங்க் அனுப்பட்டுமா?",
+        "pause_after_ms": 600
+      },
+      {
+        "speaker": "agent",
+        "emotion": "neutral",
+        "text": "ஆம், லிங்க் அனுப்புங்க. நான் உடனே கட்டிடுறேன்.",
+        "pause_after_ms": 450
+      },
+      {
+        "speaker": "customer",
+        "voice": "female",
+        "emotion": "friendly",
+        "text": "லிங்க் அனுப்பிட்டேன். பணம் செலுத்தியதும் எஸ்எம்எஸ், ஈமெயிலில் ரசீது வரும்.",
+        "pause_after_ms": 600
+      },
+      {
+        "speaker": "agent",
+        "emotion": "happy",
+        "text": "கிடைச்சுது. நினைவூட்டியதுக்கு நன்றி.",
+        "pause_after_ms": 500
+      },
+      {
+        "speaker": "customer",
+        "voice": "female",
+        "emotion": "friendly",
+        "text": "மிக்க நன்றி. தாமதக் கட்டணம் தவிர்க்க கடைசி தேதிக்கு முன்னாடி கட்டிடுங்க. நல்ல நாள்!",
+        "pause_after_ms": 1000
+      }
+    ],
+    "te": [
+      {
+        "speaker": "customer",
+        "voice": "female",
+        "emotion": "neutral",
+        "text": "నమస్తే, మీ మూడు వేల రెండు వందల రూపాయల విద్యుత్ బిల్లు రేపు చెల్లించాల్సి ఉందని గుర్తు చేయడానికి కాల్ చేశాను.",
+        "pause_after_ms": 500
+      },
+      {
+        "speaker": "agent",
+        "emotion": "concerned",
+        "text": "ఓహో, నేను ఇప్పటికే చెల్లించానని అనుకున్నాను. చూస్తాను. బిల్లు వ్యవధి నిర్ధారించగలరా?",
+        "pause_after_ms": 550
+      },
+      {
+        "speaker": "customer",
+        "voice": "female",
+        "emotion": "professional",
+        "text": "ఇది గత నెల మొదటి నుంచి ముప్పై ఒకటో తేదీ వరకు బిల్లింగ్ సైకిల్ కోసం. రేపు సాయంత్రం ఐదు గంటల లోపు చెల్లించాలి.",
+        "pause_after_ms": 600
+      },
+      {
+        "speaker": "agent",
+        "emotion": "neutral",
+        "text": "సరే, ఈరోజే చెల్లిస్తాను. సులభమైన మార్గం ఏమిటి?",
+        "pause_after_ms": 450
+      },
+      {
+        "speaker": "customer",
+        "voice": "female",
+        "emotion": "friendly",
+        "text": "అధికారిక యాప్ లేదా వెబ్‌సైట్ ద్వారా చెల్లించవచ్చు. మీ రిజిస్టర్డ్ మొబైల్ నంబర్‌కు పేమెంట్ లింక్ పంపాలా?",
+        "pause_after_ms": 600
+      },
+      {
+        "speaker": "agent",
+        "emotion": "neutral",
+        "text": "అవును, లింక్ పంపండి. వెంటనే చెల్లిస్తాను.",
+        "pause_after_ms": 450
+      },
+      {
+        "speaker": "customer",
+        "voice": "female",
+        "emotion": "friendly",
+        "text": "లింక్ పంపాను. చెల్లింపు జరిగిన వెంటనే SMS, ఇమెయిల్‌లో రసీదు వస్తుంది.",
+        "pause_after_ms": 600
+      },
+      {
+        "speaker": "agent",
+        "emotion": "happy",
+        "text": "అందింది. గుర్తు చేసినందుకు ధన్యవాదాలు.",
+        "pause_after_ms": 500
+      },
+      {
+        "speaker": "customer",
+        "voice": "female",
+        "emotion": "friendly",
+        "text": "మీకు స్వాగతం. ఆలస్య రుసుము తప్పించుకోవడానికి గడువు లోపు చెల్లించండి. మంచి రోజు!",
+        "pause_after_ms": 1000
+      }
+    ]
+  },
+  "feedback-surveys": {
+    "en": [
+      {
+        "speaker": "customer",
+        "voice": "female",
+        "emotion": "friendly",
+        "text": "Hello, I'm calling from customer care to get your feedback on the service you received last week. Do you have a couple of minutes?",
+        "pause_after_ms": 500
+      },
+      {
+        "speaker": "agent",
+        "emotion": "neutral",
+        "text": "Sure, I have a few minutes.",
+        "pause_after_ms": 400
+      },
+      {
+        "speaker": "customer",
+        "voice": "female",
+        "emotion": "professional",
+        "text": "Thank you. On a scale of one to five, how would you rate the overall service experience?",
+        "pause_after_ms": 500
+      },
+      {
+        "speaker": "agent",
+        "emotion": "happy",
+        "text": "I'd give it a four. The staff was friendly, but the wait time was a bit long.",
+        "pause_after_ms": 500
+      },
+      {
+        "speaker": "customer",
+        "voice": "female",
+        "emotion": "empathetic",
+        "text": "Thank you for that honest feedback. Was the wait time the main issue, or was there anything else we could improve?",
+        "pause_after_ms": 550
+      },
+      {
+        "speaker": "agent",
+        "emotion": "neutral",
+        "text": "Mostly the wait. Maybe you could send updates on the app so people know how long it'll take.",
+        "pause_after_ms": 500
+      },
+      {
+        "speaker": "customer",
+        "voice": "female",
+        "emotion": "professional",
+        "text": "That's a very helpful suggestion. I'll pass it on to the relevant team. Would you like us to follow up with you about it?",
+        "pause_after_ms": 600
+      },
+      {
+        "speaker": "agent",
+        "emotion": "neutral",
+        "text": "No need, just implementing it would be great.",
+        "pause_after_ms": 450
+      },
+      {
+        "speaker": "customer",
+        "voice": "female",
+        "emotion": "friendly",
+        "text": "Understood. Thank you for your time and feedback. Have a good day!",
+        "pause_after_ms": 1000
+      }
+    ],
+    "hi": [
+      {
+        "speaker": "customer",
+        "voice": "female",
+        "emotion": "friendly",
+        "text": "नमस्ते, मैं customer care से बोल रही हूँ, पिछले हफ़्ते की service पर आपका feedback लेना चाहती हूँ। कुछ minute हैं?",
+        "pause_after_ms": 500
+      },
+      {
+        "speaker": "agent",
+        "emotion": "neutral",
+        "text": "हाँ, कुछ minute हैं।",
+        "pause_after_ms": 400
+      },
+      {
+        "speaker": "customer",
+        "voice": "female",
+        "emotion": "professional",
+        "text": "Thanks। 1 से 5 के scale पर overall service experience को कितना rate करेंगे?",
+        "pause_after_ms": 500
+      },
+      {
+        "speaker": "agent",
+        "emotion": "happy",
+        "text": "मैं 4 दूँगा। Staff friendly था, लेकिन wait time थोड़ा ज़्यादा था।",
+        "pause_after_ms": 500
+      },
+      {
+        "speaker": "customer",
+        "voice": "female",
+        "emotion": "empathetic",
+        "text": "ईमानदार feedback के लिए thanks। Wait time ही main issue था, या कुछ और भी improve कर सकते हैं?",
+        "pause_after_ms": 550
+      },
+      {
+        "speaker": "agent",
+        "emotion": "neutral",
+        "text": "ज़्यादातर wait ही। App पर updates भेज दीजिए ताकि लोगों को पता चले कितना time लगेगा।",
+        "pause_after_ms": 500
+      },
+      {
+        "speaker": "customer",
+        "voice": "female",
+        "emotion": "professional",
+        "text": "बहुत helpful suggestion है। मैं relevant team को pass कर दूँगी। चाहें तो follow-up करें?",
+        "pause_after_ms": 600
+      },
+      {
+        "speaker": "agent",
+        "emotion": "neutral",
+        "text": "ज़रूरत नहीं, implement हो जाए तो बहुत अच्छा।",
+        "pause_after_ms": 450
+      },
+      {
+        "speaker": "customer",
+        "voice": "female",
+        "emotion": "friendly",
+        "text": "समझ गई। आपका time और feedback के लिए thanks। आपका दिन अच्छा रहे!",
+        "pause_after_ms": 1000
+      }
+    ],
+    "ta": [
+      {
+        "speaker": "customer",
+        "voice": "female",
+        "emotion": "friendly",
+        "text": "வணக்கம், வாடிக்கையாளர் சேவையிலேர்ந்து பேசுறேன், கடந்த வாரம் பெற்ற சேவை குறித்த உங்கள் கருத்தை அறிய விரும்புறேன். இரண்டு நிமிஷம் நேரம் இருக்கா?",
+        "pause_after_ms": 500
+      },
+      {
+        "speaker": "agent",
+        "emotion": "neutral",
+        "text": "ஆம், கொஞ்சம் நேரம் இருக்கு.",
+        "pause_after_ms": 400
+      },
+      {
+        "speaker": "customer",
+        "voice": "female",
+        "emotion": "professional",
+        "text": "நன்றி. ஒன்று முதல் ஐந்து வரையிலான அளவில் ஒட்டுமொத்த சேவையை எப்படி மதிப்பிடுவீங்க?",
+        "pause_after_ms": 500
+      },
+      {
+        "speaker": "agent",
+        "emotion": "happy",
+        "text": "நான்கு தருவேன். பணியாளர்கள் நட்பாக இருந்தாங்க, ஆனா காத்திருப்பு நேரம் கொஞ்சம் அதிகம்.",
+        "pause_after_ms": 500
+      },
+      {
+        "speaker": "customer",
+        "voice": "female",
+        "emotion": "empathetic",
+        "text": "நேர்மையான கருத்துக்கு நன்றி. காத்திருப்பு நேரமே முக்கிய பிரச்சினையா, இல்லை வேறு ஏதாவது மேம்படுத்தணுமா?",
+        "pause_after_ms": 550
+      },
+      {
+        "speaker": "agent",
+        "emotion": "neutral",
+        "text": "பெரும்பாலும் காத்திருப்பு தான். ஆப்பில் அப்டேட் அனுப்புங்க, எவ்வளவு நேரம் ஆகும்னு மக்களுக்குத் தெரியும்.",
+        "pause_after_ms": 500
+      },
+      {
+        "speaker": "customer",
+        "voice": "female",
+        "emotion": "professional",
+        "text": "ரொம்ப உதவியான பரிந்துரை. சம்பந்தப்பட்ட குழுவுக்குப் பகிர்கிறேன். அதைப் பற்றி மீண்டும் தொடர்பு கொள்ளவா?",
+        "pause_after_ms": 600
+      },
+      {
+        "speaker": "agent",
+        "emotion": "neutral",
+        "text": "தேவையில்லை, செயல்படுத்தினா போதும்.",
+        "pause_after_ms": 450
+      },
+      {
+        "speaker": "customer",
+        "voice": "female",
+        "emotion": "friendly",
+        "text": "புரிஞ்சுது. உங்கள் நேரத்துக்கும் கருத்துக்கும் நன்றி. நல்ல நாள்!",
+        "pause_after_ms": 1000
+      }
+    ],
+    "te": [
+      {
+        "speaker": "customer",
+        "voice": "female",
+        "emotion": "friendly",
+        "text": "నమస్తే, కస్టమర్ కేర్ నుంచి కాల్ చేస్తున్నాను, గత వారం పొందిన సేవపై మీ అభిప్రాయం తెలుసుకోవాలనుకుంటున్నాను. రెండు నిమిషాలు ఉన్నాయా?",
+        "pause_after_ms": 500
+      },
+      {
+        "speaker": "agent",
+        "emotion": "neutral",
+        "text": "అవును, కొన్ని నిమిషాలు ఉన్నాయి.",
+        "pause_after_ms": 400
+      },
+      {
+        "speaker": "customer",
+        "voice": "female",
+        "emotion": "professional",
+        "text": "ధన్యవాదాలు. ఒకటి నుంచి ఐదు వరకు స్కేల్‌లో మొత్తం సేవ అనుభవాన్ని ఎలా రేట్ చేస్తారు?",
+        "pause_after_ms": 500
+      },
+      {
+        "speaker": "agent",
+        "emotion": "happy",
+        "text": "నాలుగు ఇస్తాను. సిబ్బంది స్నేహపూర్వకంగా ఉన్నారు, కానీ వేచి ఉండాల్సిన సమయం కొంచెం ఎక్కువ.",
+        "pause_after_ms": 500
+      },
+      {
+        "speaker": "customer",
+        "voice": "female",
+        "emotion": "empathetic",
+        "text": "నిజాయితీగా చెప్పినందుకు ధన్యవాదాలు. వేచి ఉండే సమయమే ప్రధాన సమస్యా, లేక మెరుగుపరచాల్సినవి ఇంకేమైనా ఉన్నాయా?",
+        "pause_after_ms": 550
+      },
+      {
+        "speaker": "agent",
+        "emotion": "neutral",
+        "text": "ఎక్కువగా వేచి ఉండే సమయం. యాప్‌లో అప్‌డేట్‌లు పంపండి, ఎంత సేపు పడుతుందో ప్రజలకు తెలుస్తుంది.",
+        "pause_after_ms": 500
+      },
+      {
+        "speaker": "customer",
+        "voice": "female",
+        "emotion": "professional",
+        "text": "ఇది చాలా ఉపయోగకరమైన సూచన. సంబంధిత బృందానికి అందిస్తాను. దాని గురించి మళ్లీ సంప్రదించాలా?",
+        "pause_after_ms": 600
+      },
+      {
+        "speaker": "agent",
+        "emotion": "neutral",
+        "text": "అవసరం లేదు, అమలు చేస్తే చాలు.",
+        "pause_after_ms": 450
+      },
+      {
+        "speaker": "customer",
+        "voice": "female",
+        "emotion": "friendly",
+        "text": "అర్థమైంది. మీ సమయం, అభిప్రాయానికి ధన్యవాదాలు. మంచి రోజు!",
+        "pause_after_ms": 1000
+      }
+    ]
+  },
+  "event-promotions": {
+    "en": [
+      {
+        "speaker": "customer",
+        "voice": "female",
+        "emotion": "friendly",
+        "text": "Hi, I'm calling to let you know about an exclusive product launch event this Saturday at our flagship store. Would you be interested in attending?",
+        "pause_after_ms": 500
+      },
+      {
+        "speaker": "agent",
+        "emotion": "curious",
+        "text": "That sounds interesting. What time is the event, and is there any registration required?",
+        "pause_after_ms": 500
+      },
+      {
+        "speaker": "customer",
+        "voice": "female",
+        "emotion": "professional",
+        "text": "It starts at eleven in the morning and runs until three. Registration is free but required for entry. I can reserve a spot for you right now.",
+        "pause_after_ms": 600
+      },
+      {
+        "speaker": "agent",
+        "emotion": "neutral",
+        "text": "Will there be any discounts or special offers for attendees?",
+        "pause_after_ms": 450
+      },
+      {
+        "speaker": "customer",
+        "voice": "female",
+        "emotion": "friendly",
+        "text": "Yes, attendees get early access to new products and a fifteen percent discount on purchases made during the event.",
+        "pause_after_ms": 600
+      },
+      {
+        "speaker": "agent",
+        "emotion": "happy",
+        "text": "That sounds good. Please reserve a spot for me.",
+        "pause_after_ms": 450
+      },
+      {
+        "speaker": "customer",
+        "voice": "female",
+        "emotion": "friendly",
+        "text": "Done. I've reserved one spot under your name. You'll receive a confirmation with the venue details by email.",
+        "pause_after_ms": 600
+      },
+      {
+        "speaker": "agent",
+        "emotion": "happy",
+        "text": "Thank you, I'll look out for it.",
+        "pause_after_ms": 500
+      },
+      {
+        "speaker": "customer",
+        "voice": "female",
+        "emotion": "friendly",
+        "text": "You're welcome. We look forward to seeing you at the event. Have a great day!",
+        "pause_after_ms": 1000
+      }
+    ],
+    "hi": [
+      {
+        "speaker": "customer",
+        "voice": "female",
+        "emotion": "friendly",
+        "text": "नमस्ते, मैं इस Saturday हमारे flagship store पर होने वाले exclusive product launch event के बारे में बताने के लिए call कर रही हूँ। Attend करना चाहेंगे?",
+        "pause_after_ms": 500
+      },
+      {
+        "speaker": "agent",
+        "emotion": "curious",
+        "text": "Sounds interesting! Event कितने बजे है, और registration ज़रूरी है क्या?",
+        "pause_after_ms": 500
+      },
+      {
+        "speaker": "customer",
+        "voice": "female",
+        "emotion": "professional",
+        "text": "सुबह 11 बजे शुरू होकर 3 बजे तक चलेगा। Registration free है लेकिन entry के लिए ज़रूरी है। मैं अभी आपके लिए spot reserve कर सकती हूँ।",
+        "pause_after_ms": 600
+      },
+      {
+        "speaker": "agent",
+        "emotion": "neutral",
+        "text": "Attendees के लिए कोई discounts या special offers होंगे?",
+        "pause_after_ms": 450
+      },
+      {
+        "speaker": "customer",
+        "voice": "female",
+        "emotion": "friendly",
+        "text": "हाँ, attendees को new products का early access मिलेगा और event के दौरान खरीदारी पर 15% discount मिलेगा।",
+        "pause_after_ms": 600
+      },
+      {
+        "speaker": "agent",
+        "emotion": "happy",
+        "text": "बहुत अच्छा। मेरे लिए एक spot reserve कर दीजिए।",
+        "pause_after_ms": 450
+      },
+      {
+        "speaker": "customer",
+        "voice": "female",
+        "emotion": "friendly",
+        "text": "हो गया। आपके नाम पर एक spot reserve कर दिया है। Venue details के साथ confirmation email पर आ जाएगा।",
+        "pause_after_ms": 600
+      },
+      {
+        "speaker": "agent",
+        "emotion": "happy",
+        "text": "Thank you, मैं इंतज़ार करूँगा।",
+        "pause_after_ms": 500
+      },
+      {
+        "speaker": "customer",
+        "voice": "female",
+        "emotion": "friendly",
+        "text": "कोई बात नहीं। Event में आपका स्वागत रहेगा। आपका दिन अच्छा रहे!",
+        "pause_after_ms": 1000
+      }
+    ],
+    "ta": [
+      {
+        "speaker": "customer",
+        "voice": "female",
+        "emotion": "friendly",
+        "text": "வணக்கம், இந்த சனிக்கிழமை எங்க முதன்மைக் கடையில் நடக்கும் பிரத்யேகப் பொருள் அறிமுக நிகழ்வு பற்றி தெரிவிக்க கூப்பிட்டேன். கலந்துகொள்ள விருப்பமா?",
+        "pause_after_ms": 500
+      },
+      {
+        "speaker": "agent",
+        "emotion": "curious",
+        "text": "சுவாரஸ்யமா இருக்கு. நிகழ்வு எத்தனை மணிக்கு, முன்பதிவு அவசியமா?",
+        "pause_after_ms": 500
+      },
+      {
+        "speaker": "customer",
+        "voice": "female",
+        "emotion": "professional",
+        "text": "காலை பதினொரு மணிக்குத் தொடங்கி மதியம் மூன்று மணி வரை. முன்பதிவு இலவசம், ஆனா நுழைவுக்கு அவசியம். இப்பவே உங்களுக்கு இடம் ஒதுக்கலாம்.",
+        "pause_after_ms": 600
+      },
+      {
+        "speaker": "agent",
+        "emotion": "neutral",
+        "text": "வருபவர்களுக்கு தள்ளுபடிகள் அல்லது சிறப்புச் சலுகைகள் ஏதாவது இருக்கா?",
+        "pause_after_ms": 450
+      },
+      {
+        "speaker": "customer",
+        "voice": "female",
+        "emotion": "friendly",
+        "text": "ஆம், வருபவர்களுக்கு புதிய பொருட்களின் முன்னோட்ட அணுகல், நிகழ்வின் போது வாங்கும் பொருட்களுக்கு பதினைந்து சதவீத தள்ளுபடி கிடைக்கும்.",
+        "pause_after_ms": 600
+      },
+      {
+        "speaker": "agent",
+        "emotion": "happy",
+        "text": "நல்லா இருக்கு. எனக்கு ஒரு இடம் ஒதுக்குங்க.",
+        "pause_after_ms": 450
+      },
+      {
+        "speaker": "customer",
+        "voice": "female",
+        "emotion": "friendly",
+        "text": "ஒதுக்கிட்டேன். உங்க பெயரில் ஒரு இடம் ஒதுக்கப்பட்டிருக்கு. இடத்தின் விவரங்களோட உறுதிப்படுத்தல் மின்னஞ்சல்ல வரும்.",
+        "pause_after_ms": 600
+      },
+      {
+        "speaker": "agent",
+        "emotion": "happy",
+        "text": "நன்றி, காத்திருக்கிறேன்.",
+        "pause_after_ms": 500
+      },
+      {
+        "speaker": "customer",
+        "voice": "female",
+        "emotion": "friendly",
+        "text": "மிக்க நன்றி. நிகழ்வில் உங்களை வரவேற்க காத்திருக்கிறோம். நல்ல நாள்!",
+        "pause_after_ms": 1000
+      }
+    ],
+    "te": [
+      {
+        "speaker": "customer",
+        "voice": "female",
+        "emotion": "friendly",
+        "text": "నమస్తే, ఈ శనివారం మా ప్రధాన స్టోర్‌లో జరిగే ప్రత్యేక ఉత్పత్తి ప్రారంభోత్సవం గురించి తెలియజేయడానికి కాల్ చేశాను. హాజరవుతారా?",
+        "pause_after_ms": 500
+      },
+      {
+        "speaker": "agent",
+        "emotion": "curious",
+        "text": "ఆసక్తికరంగా ఉంది. కార్యక్రమం ఎప్పుడు, రిజిస్ట్రేషన్ అవసరమా?",
+        "pause_after_ms": 500
+      },
+      {
+        "speaker": "customer",
+        "voice": "female",
+        "emotion": "professional",
+        "text": "ఉదయం పదకొండు గంటలకు మొదలై మధ్యాహ్నం మూడు గంటల వరకు కొనసాగుతుంది. రిజిస్ట్రేషన్ ఉచితం కానీ ప్రవేశానికి తప్పనిసరి. ఇప్పుడే మీకు స్థానం రిజర్వ్ చేయగలను.",
+        "pause_after_ms": 600
+      },
+      {
+        "speaker": "agent",
+        "emotion": "neutral",
+        "text": "హాజరయ్యేవారికి తగ్గింపులు లేదా ప్రత్యేక ఆఫర్లు ఏమైనా ఉంటాయా?",
+        "pause_after_ms": 450
+      },
+      {
+        "speaker": "customer",
+        "voice": "female",
+        "emotion": "friendly",
+        "text": "అవును, హాజరయ్యేవారికి కొత్త ఉత్పత్తులకు ముందస్తు యాక్సెస్, కార్యక్రమంలో కొనుగోలుపై పదిహేను శాతం తగ్గింపు లభిస్తాయి.",
+        "pause_after_ms": 600
+      },
+      {
+        "speaker": "agent",
+        "emotion": "happy",
+        "text": "బాగుంది. నాకు ఒక స్థానం రిజర్వ్ చేయండి.",
+        "pause_after_ms": 450
+      },
+      {
+        "speaker": "customer",
+        "voice": "female",
+        "emotion": "friendly",
+        "text": "అయింది. మీ పేరుతో ఒక స్థానం రిజర్వ్ చేశాను. వేదిక వివరాలతో నిర్ధారణ ఇమెయిల్‌కు వస్తుంది.",
+        "pause_after_ms": 600
+      },
+      {
+        "speaker": "agent",
+        "emotion": "happy",
+        "text": "ధన్యవాదాలు, ఎదురుచూస్తాను.",
+        "pause_after_ms": 500
+      },
+      {
+        "speaker": "customer",
+        "voice": "female",
+        "emotion": "friendly",
+        "text": "మీకు స్వాగతం. కార్యక్రమంలో మిమ్మల్ని చూడటానికి ఎదురుచూస్తున్నాం. మంచి రోజు!",
+        "pause_after_ms": 1000
+      }
+    ]
+  }
+}

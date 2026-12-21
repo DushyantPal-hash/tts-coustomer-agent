@@ -38,6 +38,21 @@ class GenerateLanguageTests(unittest.TestCase):
             self.assertGreaterEqual(duration_ms, 750)
             self.assertLessEqual(duration_ms, 900)
 
+    def test_parses_labeled_multiline_dialogue(self):
+        turns = main.parse_dialogue(
+            "Customer: Hi there.\nI have a question.\n\nAgent: Happy to help."
+        )
+        self.assertEqual(turns, [
+            {"speaker": "customer", "text": "Hi there. I have a question."},
+            {"speaker": "agent", "text": "Happy to help."},
+        ])
+
+    def test_rejects_dialogue_without_both_speakers(self):
+        with self.assertRaisesRegex(ValueError, "Start each turn"):
+            main.parse_dialogue("Hi, I need help.")
+        with self.assertRaisesRegex(ValueError, "at least one Customer"):
+            main.parse_dialogue("Customer: Hi.")
+
 
 if __name__ == "__main__":
     unittest.main()

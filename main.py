@@ -18,12 +18,55 @@ VOICE_MAP = {
 
 LANGUAGE_NAMES = {"en": "English", "hi": "Hindi", "ta": "Tamil", "te": "Telugu"}
 MAX_CONCURRENT_SYNTHESIS = 4
+MAX_SCRIPT_LENGTH = 10000
+MAX_TURNS = 50
 
 def safe_name(value: str) -> str:
     return re.sub(r"[^a-zA-Z0-9_-]+", "_", value).strip("_").lower() or "scenario"
 
-async def synthesize(text: str, voice: str, rate: str,
-                     semaphore: asyncio.Semaphore) -> AudioSegment:
+def parse_dialogue(text: str) -> list:
+    if not isinstance(text, str) or not text.strip():
+        raise ValueError("Enter a script before generating audio.")
+    if len(text) > MAX_SCRIPT_LENGTH:
+        raise ValueError(f"Scripts must be {MAX_SCRIPT_LENGTH} characters or fewer.")
+
+    turns = []
+    current_speaker = None
+    current_text = []
+    speaker_pattern = re.compile(r"^(customer|agent)\s*:\s*(.*)$", re.IGNORECASE)
+
+    def save_turn():
+        if current_speaker is None:
+            return
+        turn_text = " ".join(current_text).strip()
+        if not turn_text:
+            raise ValueError(f"{current_speaker.title()} turns cannot be empty.")
+        turns.append({"speaker": current_speaker, "text": turn_text})
+        if len(turns) > MAX_TURNS:
+            raise ValueError(f"Scripts must have {MAX_TURNS} turns or fewer.")
+
+    for line in text.splitlines():
+        line = line.strip()
+        if not line:
+            continue
+        match = speaker_pattern.match(line)
+        if match:
+            save_turn()
+            current_speaker = match.group(1).lower()
+            current_text = [match.group(2).strip()] if match.group(2).strip() else []
+        elif current_speaker is None:
+            raise ValueError("Start each turn with 'Customer:' or 'Agent:'.")
+        else:
+            current_text.append(line)
+    save_turn()
+
+    speakers = {turn["speaker"] for turn in turns}
+    if "customer" not in speakers or "agent" not in speakers:
+        raise ValueError("Include at least one Customer turn and one Agent turn.")
+    return turns
+
+async def synthesize_mp3(text: str, voice: str, rate: str,
+                        semaphore: asyncio.Semaphore) -> bytes:
     communicate = edge_tts.Communicate(text=text, voice=voice, rate=rate)
     audio = bytearray()
     async with semaphore:
@@ -35,6 +78,11 @@ async def synthesize(text: str, voice: str, rate: str,
                 audio.extend(chunk)
     if not audio:
         raise RuntimeError(f"No audio received for voice {voice}.")
+    return bytes(audio)
+
+async def synthesize(text: str, voice: str, rate: str,
+                     semaphore: asyncio.Semaphore) -> AudioSegment:
+    audio = await synthesize_mp3(text, voice, rate, semaphore)
     return AudioSegment.from_file(BytesIO(audio), format="mp3")
 
 async def generate_language(lang: str, turns: list, scenario_name: str,

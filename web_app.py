@@ -31,6 +31,9 @@ MAX_TRANSLATION_QUERY_BYTES = 4000
 LANGUAGE_ORDER = ("en", "hi", "te", "ta")
 TRANSLATED_LANGUAGES = ("hi", "te", "ta")
 JOB_ID_PATTERN = re.compile(r"^[0-9a-f]{32}$")
+CSS_IMPORT_PATTERN = re.compile(
+    r'@import\s+url\(["\']\./([a-z0-9-]+\.css)["\']\);'
+)
 HINDI_GENDER_PAIRS = (
     ("चाहता हूँ", "चाहती हूँ"),
     ("चाहता हूं", "चाहती हूं"),
@@ -192,6 +195,19 @@ def convert_hindi_numbers_to_hindi_words(text: str) -> str:
     )
 
 
+def read_stylesheet(filename: str) -> bytes:
+    css_path = WEB_ROOT / "css" / filename
+    stylesheet = css_path.read_text(encoding="utf-8")
+    if filename == "style.css":
+        stylesheet = CSS_IMPORT_PATTERN.sub(
+            lambda match: (css_path.parent / match.group(1)).read_text(
+                encoding="utf-8"
+            ),
+            stylesheet,
+        )
+    return stylesheet.encode("utf-8")
+
+
 def translate_texts(texts: list, target_language: str) -> list:
     translated = []
     try:
@@ -272,11 +288,11 @@ async def generate_all_languages(turns: list, job_id: str):
 
 class StudioHandler(BaseHTTPRequestHandler):
     def _send(self, status: int, content_type: str, body: bytes,
-              extra_headers=None):
+              extra_headers=None, cache_control: str = "no-store"):
         self.send_response(status)
         self.send_header("Content-Type", content_type)
         self.send_header("Content-Length", str(len(body)))
-        self.send_header("Cache-Control", "no-store")
+        self.send_header("Cache-Control", cache_control)
         for name, value in (extra_headers or {}).items():
             self.send_header(name, value)
         self.end_headers()
@@ -316,6 +332,24 @@ class StudioHandler(BaseHTTPRequestHandler):
             self._serve_audio(job_id, language, kind == "download")
             return
 
+        css_match = re.fullmatch(r"/css/([a-z0-9-]+\.css)", path)
+        if css_match:
+            try:
+                body = read_stylesheet(css_match.group(1))
+            except FileNotFoundError:
+                self._send_json(404, {"error": "Not found."})
+                return
+            except OSError as exc:
+                self._send_json(500, {"error": f"Unable to load the stylesheet: {exc}"})
+                return
+            self._send(
+                200,
+                "text/css; charset=utf-8",
+                body,
+                cache_control="public, max-age=300",
+            )
+            return
+
         pages = {
             "/": ("index.html", "text/html; charset=utf-8"),
             "/app.js": ("app.js", "text/javascript; charset=utf-8"),
@@ -331,7 +365,12 @@ class StudioHandler(BaseHTTPRequestHandler):
         except OSError as exc:
             self._send_json(500, {"error": f"Unable to load the web interface: {exc}"})
             return
-        self._send(200, content_type, body)
+        self._send(
+            200,
+            content_type,
+            body,
+            cache_control="public, max-age=300",
+        )
 
     def do_POST(self):
         if urlsplit(self.path).path != "/api/generate":

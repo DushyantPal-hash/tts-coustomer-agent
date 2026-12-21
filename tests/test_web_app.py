@@ -1,8 +1,11 @@
 import asyncio
 import json
+import threading
 import unittest
+from http.server import ThreadingHTTPServer
 from unittest.mock import patch
 from urllib.parse import parse_qs, urlsplit
+from urllib.request import urlopen
 
 import web_app
 
@@ -19,6 +22,38 @@ class FakeResponse:
 
     def read(self):
         return self.body
+
+
+class WebStaticAssetTests(unittest.TestCase):
+    def setUp(self):
+        self.server = ThreadingHTTPServer(("127.0.0.1", 0), web_app.StudioHandler)
+        self.server_thread = threading.Thread(target=self.server.serve_forever)
+        self.server_thread.start()
+        self.base_url = f"http://127.0.0.1:{self.server.server_port}"
+
+    def tearDown(self):
+        self.server.shutdown()
+        self.server.server_close()
+        self.server_thread.join()
+
+    def test_css_files_are_served_with_css_content_type(self):
+        with urlopen(f"{self.base_url}/") as response:
+            page = response.read().decode("utf-8")
+        self.assertIn('href="/css/style.css"', page)
+
+        with urlopen(f"{self.base_url}/css/style.css") as response:
+            stylesheet = response.read().decode("utf-8")
+            self.assertEqual(response.headers.get_content_type(), "text/css")
+            self.assertEqual(
+                response.headers.get("Cache-Control"),
+                "public, max-age=300",
+            )
+
+        self.assertIn(":root {", stylesheet)
+        self.assertIn(".site-footer {", stylesheet)
+        self.assertNotIn("@import", stylesheet)
+        with urlopen(f"{self.base_url}/css/footer.css") as response:
+            self.assertIn("footer {", response.read().decode("utf-8"))
 
 
 class WebTranslationTests(unittest.TestCase):

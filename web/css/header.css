@@ -1,0 +1,167 @@
+/* header.css — glass floating navbar with nav links */
+.topbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    position: fixed;
+    top: 16px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: min(94%, 1240px);
+    z-index: 1000;
+    padding: 10px 18px;
+    border-radius: 18px;
+    background: rgba(14, 20, 32, .55);
+    backdrop-filter: blur(24px) saturate(1.6);
+    /* -webkit-backdrop-filter: blur(24px) saturate(1.6); */
+    border: 1px solid rgba(255, 255, 255, .10);
+    box-shadow: 0 12px 50px rgba(0, 0, 0, .45), inset 0 1px 0 rgba(255, 255, 255, .08);
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 11px;
+    text-decoration: none;
+    color: inherit;
+}
+
+.brand-icon {
+    display: grid;
+    width: 42px;
+    height: 42px;
+    place-items: center;
+    border-radius: 12px;
+    /* background: linear-gradient(135deg, #9dff7a, #5bcf49); */
+    background: linear-gradient(90deg, #0085FA 0%, #405FF7 50%, #8037F5 100%);
+    box-shadow: 0 0 0 1px rgba(157, 255, 122, .35), 0 4px 22px rgba(157, 255, 122, .30);
+}
+
+.brand-icon.small {
+    width: 36px;
+    height: 36px;
+    border-radius: 10px;
+}
+
+.brand-icon svg {
+    width: 26px;
+    height: 26px;
+    color: white;
+}
+
+.brand-icon.small svg {
+    width: 22px;
+    height: 22px;
+}
+
+.brand-name {
+    font-size: 14px;
+    font-weight: 800;
+    letter-spacing: .01em;
+}
+
+.brand-sub-name {
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: .01em;
+    /* color: #7f8ea5; */
+}
+
+.brand-caption {
+    margin-top: 1px;
+    color: var(--color-muted);
+    font-size: 10px;
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+}
+
+.nav-links a {
+    padding: 8px 13px;
+    border-radius: 9px;
+    color: #a7b5ca;
+    font-size: 12px;
+    font-weight: 600;
+    text-decoration: none;
+    transition: color .2s, background .2s;
+}
+
+.nav-links a:hover {
+    color: #eef3fb;
+    background: rgba(255, 255, 255, .06);
+}
+
+.nav-actions {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.language-pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 8px 13px;
+    border: 1px solid rgba(255, 255, 255, .12);
+    border-radius: 999px;
+    background: rgba(18, 26, 40, .7);
+    color: #b9c6dc;
+    font-size: 9px;
+    font-weight: 800;
+    letter-spacing: .10em;
+    white-space: nowrap;
+}
+
+.pill-wave {
+    display: inline-flex;
+    align-items: center;
+    gap: 2px;
+    height: 12px;
+}
+
+.pill-wave i {
+    display: block;
+    width: 2px;
+    border-radius: 2px;
+    /* background: linear-gradient(180deg, #9dff7a, #6be0ff); */
+    background: linear-gradient(180deg, #329efc 0%, #687eed 60%, #8b5fd2 100%);
+    animation: pill-wave 1.4s ease-in-out infinite;
+}
+
+.pill-wave i:nth-child(1) {
+    height: 5px;
+    animation-delay: 0s;
+}
+
+.pill-wave i:nth-child(2) {
+    height: 10px;
+    animation-delay: .15s;
+}
+
+.pill-wave i:nth-child(3) {
+    height: 7px;
+    animation-delay: .3s;
+}
+
+.pill-wave i:nth-child(4) {
+    height: 11px;
+    animation-delay: .45s;
+}
+
+@keyframes pill-wave {
+
+    0%,
+    100% {
+        transform: scaleY(.5);
+        opacity: .7;
+    }
+
+    50% {
+        transform: scaleY(1);
+        opacity: 1;
+    }
+}

@@ -47,11 +47,43 @@ class GenerateLanguageTests(unittest.TestCase):
             {"speaker": "agent", "text": "Happy to help."},
         ])
 
+    def test_parses_localized_speaker_labels(self):
+        turns = main.parse_dialogue("ग्राहक: नमस्ते।\nएजेंट: नमस्कार।")
+        self.assertEqual(
+            [turn["speaker"] for turn in turns],
+            ["customer", "agent"],
+        )
+
     def test_rejects_dialogue_without_both_speakers(self):
         with self.assertRaisesRegex(ValueError, "Start each turn"):
             main.parse_dialogue("Hi, I need help.")
         with self.assertRaisesRegex(ValueError, "at least one Customer"):
             main.parse_dialogue("Customer: Hi.")
+
+    def test_selected_genders_choose_matching_voices(self):
+        requests = []
+
+        async def fake_synthesize(text, voice, rate, semaphore):
+            requests.append(voice)
+            return AudioSegment.silent(duration=100, frame_rate=24000)
+
+        with tempfile.TemporaryDirectory() as temp_dir:
+            with patch("main.synthesize", side_effect=fake_synthesize):
+                asyncio.run(main.generate_language(
+                    "hi",
+                    [
+                        {"speaker": "customer", "text": "नमस्ते"},
+                        {"speaker": "agent", "text": "नमस्कार"},
+                    ],
+                    "genders",
+                    Path(temp_dir),
+                    300,
+                    "+15%",
+                    "+20%",
+                    {"customer": "male", "agent": "female"},
+                ))
+
+        self.assertEqual(requests, ["hi-IN-MadhurNeural", "hi-IN-SwaraNeural"])
 
 
 if __name__ == "__main__":

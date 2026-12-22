@@ -9,13 +9,21 @@ from pathlib import Path
 import edge_tts
 from pydub import AudioSegment
 
-VOICE_MAP = {
-    "en": {"customer": "en-IN-NeerjaNeural", "agent": "en-IN-PrabhatNeural"},
-    "hi": {"customer": "hi-IN-SwaraNeural", "agent": "hi-IN-MadhurNeural"},
-    "ta": {"customer": "ta-IN-PallaviNeural", "agent": "ta-IN-ValluvarNeural"},
-    "te": {"customer": "te-IN-ShrutiNeural", "agent": "te-IN-MohanNeural"},
+VOICE_GENDER_MAP = {
+    "en": {"female": "en-IN-NeerjaNeural", "male": "en-IN-PrabhatNeural"},
+    "hi": {"female": "hi-IN-SwaraNeural", "male": "hi-IN-MadhurNeural"},
+    "ta": {"female": "ta-IN-PallaviNeural", "male": "ta-IN-ValluvarNeural"},
+    "te": {"female": "te-IN-ShrutiNeural", "male": "te-IN-MohanNeural"},
 }
 
+DEFAULT_VOICE_GENDERS = {"customer": "female", "agent": "male"}
+VOICE_MAP = {
+    lang: {
+        speaker: VOICE_GENDER_MAP[lang][gender]
+        for speaker, gender in DEFAULT_VOICE_GENDERS.items()
+    }
+    for lang in VOICE_GENDER_MAP
+}
 LANGUAGE_NAMES = {"en": "English", "hi": "Hindi", "ta": "Tamil", "te": "Telugu"}
 MAX_CONCURRENT_SYNTHESIS = 4
 MAX_SCRIPT_LENGTH = 10000
@@ -33,7 +41,21 @@ def parse_dialogue(text: str) -> list:
     turns = []
     current_speaker = None
     current_text = []
-    speaker_pattern = re.compile(r"^(customer|agent)\s*:\s*(.*)$", re.IGNORECASE)
+    speaker_labels = {
+        "customer": ("customer", "ग्राहक", "வாடிக்கையாளர்", "కస్టమర్"),
+        "agent": ("agent", "एजेंट", "முகவர்", "ఏజెంట్"),
+    }
+    labels = {
+        label.casefold(): speaker
+        for speaker, names in speaker_labels.items()
+        for label in names
+    }
+    speaker_pattern = re.compile(
+        r"^(" + "|".join(
+            re.escape(label) for label in sorted(labels, key=len, reverse=True)
+        ) + r")\s*:\s*(.*)$",
+        re.IGNORECASE,
+    )
 
     def save_turn():
         if current_speaker is None:
@@ -52,7 +74,7 @@ def parse_dialogue(text: str) -> list:
         match = speaker_pattern.match(line)
         if match:
             save_turn()
-            current_speaker = match.group(1).lower()
+            current_speaker = labels[match.group(1).casefold()]
             current_text = [match.group(2).strip()] if match.group(2).strip() else []
         elif current_speaker is None:
             raise ValueError("Start each turn with 'Customer:' or 'Agent:'.")
@@ -87,9 +109,16 @@ async def synthesize(text: str, voice: str, rate: str,
 
 async def generate_language(lang: str, turns: list, scenario_name: str,
                             output_root: Path, pause_ms: int, rate: str,
-                            agent_rate: str):
+                            agent_rate: str, voice_genders: dict = None):
     if lang not in VOICE_MAP:
         raise ValueError(f"Unsupported language code: {lang}")
+    if voice_genders is None:
+        voice_genders = DEFAULT_VOICE_GENDERS
+    if not isinstance(voice_genders, dict):
+        raise ValueError("Voice genders must be selected for Customer and Agent.")
+    for speaker in ("customer", "agent"):
+        if voice_genders.get(speaker) not in ("female", "male"):
+            raise ValueError(f"{speaker.title()} voice gender must be 'female' or 'male'.")
 
     turn_specs = []
 
@@ -113,7 +142,7 @@ async def generate_language(lang: str, turns: list, scenario_name: str,
     semaphore = asyncio.Semaphore(MAX_CONCURRENT_SYNTHESIS)
     requests = []
     for index, (speaker, text) in enumerate(turn_specs, start=1):
-        voice = VOICE_MAP[lang][speaker]
+        voice = VOICE_GENDER_MAP[lang][voice_genders[speaker]]
         speech_rate = agent_rate if speaker == "agent" else rate
         print(f"[{lang}] {index}/{len(turns)} {speaker} -> {voice} ({speech_rate})")
         requests.append(synthesize(text, voice, speech_rate, semaphore))

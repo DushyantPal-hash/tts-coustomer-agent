@@ -105,6 +105,10 @@
         flex-direction: column;
         /* align-items: flex-start; */
     }
+
+    .voice-setting {
+        width: 100%;
+    }
 }
 
 @media (min-width: 621px) and (max-width: 900px) {
@@ -117,6 +121,10 @@
 
     .language-showcase {
         grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .voice-setting {
+        width: 100%;
     }
 }
 

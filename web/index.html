@@ -5,7 +5,8 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#0a0e16">
-  <meta name="description" content="Turn English customer conversations into natural multilingual voice tracks.">
+  <meta name="description"
+    content="Turn customer conversations in English, Hindi, Telugu, or Tamil into multilingual voice tracks.">
   <link rel="icon" type="image/svg+xml" href="/favicon.svg">
   <title>FreeVoice Studio | HashStudioz Technologies</title>
   <link rel="stylesheet" href="/css/style.css">
@@ -49,7 +50,7 @@
           <span class="pill-wave" aria-hidden="true">
             <i></i><i></i><i></i><i></i>
           </span>
-          EN → HI · TE · TA
+          EN · HI · TE · TA
         </div>
       </div>
     </header>
@@ -62,8 +63,8 @@
           Dialogue-to-voice engine
         </div>
         <h1 id="page-title">Bring your customer<br><span class="h1-accent">conversations to life.</span></h1>
-        <p class="intro">Write one English dialogue. Instantly generate a natural female-customer and male-agent voice
-          track, translated into four languages — ready to preview and download.</p>
+        <p class="intro">Write a dialogue in English, Hindi, Telugu, or Tamil. Choose a voice for each speaker and
+          generate tracks in all four languages — ready to preview and download.</p>
         <div class="hero-badges">
           <span class="hero-badge"><b>4</b> languages</span>
           <span class="hero-badge"><b>2</b> distinct voices</span>
@@ -95,19 +96,39 @@
     <form id="generator" class="glass-panel">
       <div class="form-glow" aria-hidden="true"></div>
       <div class="form-heading">
-        <label for="script">Your English conversation</label>
-        <div class="speaker-legend" aria-label="Speaker voices">
-          <span class="speaker-chip customer"><span class="chip-dot"></span>CUSTOMER · FEMALE</span>
-          <span class="speaker-chip agent"><span class="chip-dot"></span>AGENT · MALE</span>
-        </div>
+        <label for="script">
+          Your conversation<br>
+          <span class="intro">Up to 10,000 characters</span><br>
+          <span class="intro">A Speech service feature that converts text to lifelike speech</span>
+        </label>
+        <fieldset class="voice-settings">
+          <legend>Choose speaker voices</legend>
+          <div class="voice-setting">
+            <label for="customer-gender">Customer voice</label>
+            <select id="customer-gender" name="customer_gender">
+              <option value="female" selected>Female</option>
+              <option value="male">Male</option>
+            </select>
+          </div>
+          <div class="voice-setting">
+            <label for="agent-gender">Agent voice</label>
+            <select id="agent-gender" name="agent_gender">
+              <option value="female">Female</option>
+              <option value="male" selected>Male</option>
+            </select>
+          </div>
+        </fieldset>
       </div>
       <textarea id="script" name="text" maxlength="10000"
         placeholder="Customer: Hi, I'd like to know more about your enterprise plan.&#10;&#10;Agent: Of course — I'd be happy to walk you through it."
         required></textarea>
       <div class="script-meta">
-        <span class="script-hint">Start each turn with Customer: or Agent: · Up to 10,000 characters</span>
+        <span class="script-hint">Start each turn with Customer:/Agent: (or their Hindi, Telugu, or Tamil labels) · Up
+          to 10,000 characters</span>
         <span id="counter" class="counter" aria-live="polite">0 / 10,000</span>
       </div>
+
+
 
       <div class="actions">
         <button id="generate" type="submit">
@@ -115,7 +136,7 @@
             <path d="M3 8h2l1.2-3L8.4 12l2-8L12 9h1" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
               stroke-linejoin="round" />
           </svg>
-          Generate voice tracks
+          Generate all language tracks
         </button>
         <button id="sample" class="secondary" type="button">Load sample script</button>
         <span id="status" role="status" aria-live="polite"></span>

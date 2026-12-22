@@ -48,18 +48,22 @@ account or API key is needed. Start the server in PowerShell:
 python web_app.py
 ```
 
-Open `http://127.0.0.1:8000` in your browser. Enter an English conversation with
-each turn prefixed by `Customer:` or `Agent:`, then choose **Generate all
-languages**. The app translates the turns to Hindi, Telugu, and Tamil, generates
-a combined female-customer/male-agent MP3 in each language, and provides a
-player and download button for every language. English and translated audio
-files are saved under `output/web/`. Scripts can contain up to 50 turns and
-10,000 characters, with each individual turn limited to 4,000 UTF-8 bytes.
-Hindi first-person verb forms are adjusted to match the female Customer and
-male Agent voices. Numbers use natural Hindi words (for example, `एक form`)
-instead of switching to English `one`; common English terms remain mixed into
-Hindi speech. The interface includes a sample script and HashStudioz
-Technologies attribution.
+Open `http://127.0.0.1:8000` in your browser. Enter a conversation in English,
+Hindi, Telugu, or Tamil, with each turn prefixed by `Customer:` or `Agent:`.
+Hindi, Telugu, and Tamil speaker labels are also accepted. Choose a female or
+male voice independently for Customer and Agent, then choose **Generate all
+language tracks**. The app detects the input language, translates turns into
+the other three languages, generates one combined MP3 per language, and
+provides a player and download button for every language. English and translated
+audio files are saved under `output/web/`. Scripts can contain up to 50 turns
+and 10,000 characters, with each individual turn limited to 4,000 UTF-8 bytes.
+Hindi first-person verb forms, including feminine future forms such as
+`रखूँगी`, are adjusted to match each speaker's selected voice gender. Hindi
+speech also favors common conversational wording (`payment` instead of formal
+`भुगतान`, and `ठीक है` for standalone acknowledgment `महान`). Numbers use
+natural Hindi words (for example, `एक form`) instead of switching to English
+`one`; common English terms remain mixed into Hindi speech. The interface
+includes a sample script and HashStudioz Technologies attribution.
 Google does not guarantee this unofficial endpoint and may change or rate-limit
 it. Google Translate and Microsoft Edge TTS process the script online; do not
 enter confidential information. Stop the server with `Ctrl+C`.
@@ -116,9 +120,8 @@ with language codes containing ordered speaker turns:
 
 Each language's turns must be in the desired speaking order. `speaker` must be
 `customer` or `agent`. Optional `pre_pause_ms` and `pause_after_ms` values set
-turn-specific pauses. The command-line workflow synthesizes provided text as-is;
-the web interface translates an English dialogue into the other supported
-languages before synthesis.
+turn-specific pauses. The command-line workflow synthesizes provided text as-is; the web interface
+detects supported input languages and translates the dialogue before synthesis.
 
 ## Troubleshooting
 

@@ -16,6 +16,7 @@ from edge_tts.exceptions import EdgeTTSException
 from pydub.exceptions import CouldntDecodeError, CouldntEncodeError
 
 from main import (
+    DEFAULT_VOICE_GENDERS,
     LANGUAGE_NAMES,
     MAX_SCRIPT_LENGTH,
     VOICE_MAP,
@@ -29,7 +30,6 @@ MAX_REQUEST_BYTES = MAX_SCRIPT_LENGTH * 4 + 1024
 GOOGLE_TRANSLATE_URL = "https://translate.googleapis.com/translate_a/single"
 MAX_TRANSLATION_QUERY_BYTES = 4000
 LANGUAGE_ORDER = ("en", "hi", "te", "ta")
-TRANSLATED_LANGUAGES = ("hi", "te", "ta")
 JOB_ID_PATTERN = re.compile(r"^[0-9a-f]{32}$")
 CSS_IMPORT_PATTERN = re.compile(
     r'@import\s+url\(["\']\./([a-z0-9-]+\.css)["\']\);'
@@ -53,6 +53,8 @@ HINDI_GENDER_PAIRS = (
     ("करूंगा", "करूंगी"),
     ("जाऊँगा", "जाऊँगी"),
     ("जाऊंगा", "जाऊंगी"),
+    ("रखूँगा", "रखूँगी"),
+    ("रखूंगा", "रखूंगी"),
     ("दूँगा", "दूँगी"),
     ("दूंगा", "दूंगी"),
     ("लूँगा", "लूँगी"),
@@ -131,13 +133,45 @@ class TranslationError(RuntimeError):
 def adjust_hindi_speaker_gender(text: str, speaker: str) -> str:
     if speaker not in ("customer", "agent"):
         raise ValueError("Speaker must be 'customer' or 'agent'.")
+    target_gender = DEFAULT_VOICE_GENDERS[speaker]
+    return adjust_hindi_speaker_gender_for_voice(text, speaker, target_gender)
+
+
+def adjust_hindi_speaker_gender_for_voice(text: str, speaker: str,
+                                          gender: str) -> str:
+    if speaker not in ("customer", "agent"):
+        raise ValueError("Speaker must be 'customer' or 'agent'.")
+    if gender not in ("female", "male"):
+        raise ValueError("Voice gender must be 'female' or 'male'.")
     for masculine, feminine in HINDI_GENDER_PAIRS:
-        source, replacement = (
-            (masculine, feminine) if speaker == "customer"
-            else (feminine, masculine)
+        source, replacement = (masculine, feminine) if gender == "female" else (
+            feminine, masculine
         )
         text = text.replace(source, replacement)
     return text
+
+
+DEVANAGARI_RANGE = (0x0900, 0x097F)
+TELUGU_RANGE = (0x0C00, 0x0C7F)
+TAMIL_RANGE = (0x0B80, 0x0BFF)
+LANGUAGE_SCRIPT_RANGES = {
+    "hi": DEVANAGARI_RANGE,
+    "te": TELUGU_RANGE,
+    "ta": TAMIL_RANGE,
+}
+
+
+def detect_dialogue_language(turns: list) -> str:
+    counts = {language: 0 for language in LANGUAGE_SCRIPT_RANGES}
+    for turn in turns:
+        for character in turn["text"]:
+            codepoint = ord(character)
+            for language, (start, end) in LANGUAGE_SCRIPT_RANGES.items():
+                if start <= codepoint <= end:
+                    counts[language] += 1
+                    break
+    detected = max(counts, key=counts.get)
+    return detected if counts[detected] else "en"
 
 
 def number_to_hindi_words(number: int) -> str:
@@ -195,6 +229,12 @@ def convert_hindi_numbers_to_hindi_words(text: str) -> str:
     )
 
 
+def naturalize_hindi_conversation(text: str) -> str:
+    text = text.replace("भुगतान", "payment")
+    text = re.sub(r"(?<!\w)महान\s+है(?!\w)", "ठीक है", text)
+    return re.sub(r"(?<!\w)महान(?=\s*[.!?।,]|$)", "ठीक है", text)
+
+
 def read_stylesheet(filename: str) -> bytes:
     css_path = WEB_ROOT / "css" / filename
     stylesheet = css_path.read_text(encoding="utf-8")
@@ -208,7 +248,10 @@ def read_stylesheet(filename: str) -> bytes:
     return stylesheet.encode("utf-8")
 
 
-def translate_texts(texts: list, target_language: str) -> list:
+def translate_texts(texts: list, target_language: str,
+                    source_language: str = "en") -> list:
+    if source_language == target_language:
+        return list(texts)
     translated = []
     try:
         for text in texts:
@@ -218,7 +261,7 @@ def translate_texts(texts: list, target_language: str) -> list:
                 )
             query = urlencode({
                 "client": "gtx",
-                "sl": "en",
+                "sl": source_language,
                 "tl": target_language,
                 "dt": "t",
                 "q": text,
@@ -249,20 +292,54 @@ def translate_texts(texts: list, target_language: str) -> list:
     return translated
 
 
-async def translate_dialogue(turns: list) -> dict:
+async def translate_dialogue(turns: list,
+                             voice_genders: dict = None) -> dict:
+    if voice_genders is None:
+        voice_genders = DEFAULT_VOICE_GENDERS
+    source_language = detect_dialogue_language(turns)
     source_texts = [turn["text"] for turn in turns]
+    target_languages = [
+        language for language in LANGUAGE_ORDER if language != source_language
+    ]
     translations = await asyncio.gather(*(
-        asyncio.to_thread(translate_texts, source_texts, language)
-        for language in TRANSLATED_LANGUAGES
+        asyncio.to_thread(
+            translate_texts, source_texts, language, source_language
+        )
+        for language in target_languages
     ))
-    scripts = {"en": turns}
-    for language, translated_texts in zip(TRANSLATED_LANGUAGES, translations):
+    scripts = {
+        source_language: [
+            {
+                "speaker": turn["speaker"],
+                "text": (
+                    convert_hindi_numbers_to_hindi_words(
+                        naturalize_hindi_conversation(
+                            adjust_hindi_speaker_gender_for_voice(
+                                turn["text"],
+                                turn["speaker"],
+                                voice_genders[turn["speaker"]],
+                            )
+                        )
+                    )
+                    if source_language == "hi" else turn["text"]
+                ),
+            }
+            for turn in turns
+        ]
+    }
+    for language, translated_texts in zip(target_languages, translations):
         scripts[language] = [
             {
                 "speaker": turn["speaker"],
                 "text": (
                     convert_hindi_numbers_to_hindi_words(
-                        adjust_hindi_speaker_gender(translated_text, turn["speaker"])
+                        naturalize_hindi_conversation(
+                            adjust_hindi_speaker_gender_for_voice(
+                                translated_text,
+                                turn["speaker"],
+                                voice_genders[turn["speaker"]],
+                            )
+                        )
                     )
                     if language == "hi" else translated_text
                 ),
@@ -272,8 +349,11 @@ async def translate_dialogue(turns: list) -> dict:
     return scripts
 
 
-async def generate_all_languages(turns: list, job_id: str):
-    scripts = await translate_dialogue(turns)
+async def generate_all_languages(turns: list, job_id: str,
+                                 voice_genders: dict = None):
+    if voice_genders is None:
+        voice_genders = DEFAULT_VOICE_GENDERS
+    scripts = await translate_dialogue(turns, voice_genders)
     for language in LANGUAGE_ORDER:
         await generate_language(
             language,
@@ -283,6 +363,7 @@ async def generate_all_languages(turns: list, job_id: str):
             300,
             "+15%",
             "+20%",
+            voice_genders=voice_genders,
         )
 
 
@@ -404,6 +485,19 @@ class StudioHandler(BaseHTTPRequestHandler):
             self._send_json(400, {"error": "Enter a script before generating audio."})
             return
 
+        voice_genders = {}
+        for speaker in ("customer", "agent"):
+            gender = payload.get(
+                f"{speaker}_gender", DEFAULT_VOICE_GENDERS[speaker]
+            )
+            if gender not in ("female", "male"):
+                self._send_json(
+                    400,
+                    {"error": f"{speaker.title()} voice must be female or male."},
+                )
+                return
+            voice_genders[speaker] = gender
+
         try:
             turns = parse_dialogue(text)
         except ValueError as exc:
@@ -412,7 +506,7 @@ class StudioHandler(BaseHTTPRequestHandler):
         job_id = uuid.uuid4().hex
         job_directory = OUTPUT_ROOT / job_id
         try:
-            asyncio.run(generate_all_languages(turns, job_id))
+            asyncio.run(generate_all_languages(turns, job_id, voice_genders))
         except (EdgeTTSException, aiohttp.ClientError,
                 asyncio.TimeoutError, OSError, RuntimeError, ValueError,
                 CouldntDecodeError, CouldntEncodeError) as exc:
@@ -427,6 +521,7 @@ class StudioHandler(BaseHTTPRequestHandler):
                 {"code": code, "name": LANGUAGE_NAMES[code]}
                 for code in LANGUAGE_ORDER
             ],
+            "voices": voice_genders,
         })
 
 
